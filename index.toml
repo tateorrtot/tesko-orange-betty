@@ -1161,11 +1161,6 @@ hash = "1e2aea687f71336d912ddf66a19b33a349748d3b2a6da9a94d7692ae80826c05"
 metafile = true
 
 [[files]]
-file = "mods/ecologics-neoforge-1-21-1-2-3-12.pw.toml"
-hash = "083f0bd2fd24613a6d51361a0b4b26e56642cfaf9f9ac11e21b2059f525196bd"
-metafile = true
-
-[[files]]
 file = "mods/emf-compat-core-neoforge-1-21-1-2-4-0.pw.toml"
 hash = "b90516f9c5f31d7c6585062e6e3beacc2499e5d5ef2bd79ab739a5b69e2f57fa"
 metafile = true
