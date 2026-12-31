@@ -11,6 +11,7 @@ hash = "680eb7d85b534b57bbf87fb2fd21af4ab1249e9d8863918efd85b4b253c29a35"
 [[files]]
 file = "config/MouseTweaks.cfg"
 hash = "4069ce1a439d8c37453c1b1e9f2037e0942674c7e48723a39b37eab245792ad4"
+preserve = true
 
 [[files]]
 file = "config/NoChatReports/NCR-Client.json"
@@ -59,6 +60,7 @@ hash = "1db06a7269e309d8dca59bfaa7046a9ef556ff2c68dfd311aea7ec8f62bcd2b9"
 [[files]]
 file = "config/ambientsounds-client.json"
 hash = "be0b6e162c2e51ff50a76da953644967413a8a2565b3d021bdde19b8c8409eb8"
+preserve = true
 
 [[files]]
 file = "config/amendments-client.toml"
@@ -223,6 +225,7 @@ hash = "61fd5fc798f0f0462b7f5562867fff6b347da5dc74e0c8ff997c7b6c93f13122"
 [[files]]
 file = "config/chat_heads.json5"
 hash = "934f0814dfe61c12968d28e45ebd32f39dcd758c30d1fe5a6c0d88dda8255bd3"
+preserve = true
 
 [[files]]
 file = "config/clayworks-common.toml"
@@ -531,6 +534,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 [[files]]
 file = "config/iris.properties"
 hash = "4f43162def744c4a424c749acf9a7c2f78afa6ba2b45b7d6d1fa65cc7f9add03"
+preserve = true
 
 [[files]]
 file = "config/iris_bonk-client.toml"
@@ -827,6 +831,7 @@ hash = "b627c4456e6fa0bc4b5f85e2f1cd949faedae3cb9afdaf2a5f52e6f3b6ae1f01"
 [[files]]
 file = "config/sodium-options.json"
 hash = "44478bef0973f1aa587c0493568a5cbc5426233b611f14bd2be489b5b862fa7f"
+preserve = true
 
 [[files]]
 file = "config/sootychimneys-client.toml"
@@ -887,10 +892,12 @@ hash = "c56f346a5012e0e5f7c51b4fc4705a065475dc860a85990f3c0d71df0e689995"
 [[files]]
 file = "config/voicechat/category-volumes.properties"
 hash = "94c1c4f70e5b995fbd71e86d4fa646030437fecae0685875b560a55fbd0d0e56"
+preserve = true
 
 [[files]]
 file = "config/voicechat/player-volumes.properties"
 hash = "0332261861a5ace96f503e85b0d48a8df74ea6c2f3545cd229543a6afb55ad96"
+preserve = true
 
 [[files]]
 file = "config/voicechat/translations.properties"
@@ -899,10 +906,12 @@ hash = "693643b1d393cbb3ea7f062afc4474fcd66e4036c4f8d7c056434979cbf512d1"
 [[files]]
 file = "config/voicechat/username-cache.json"
 hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+preserve = true
 
 [[files]]
 file = "config/voicechat/voicechat-client.properties"
 hash = "896f2bf5445be66592d10ad3467fa5832841256f5107abee81185a8072780bb2"
+preserve = true
 
 [[files]]
 file = "config/voicechat/voicechat-server.properties"
@@ -1644,7 +1653,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "a7a7c1633de7a85f4a1a3bc5a437fa9bf6a71b08b41b38b5fab4292a0c106047"
+hash = "f9447359dadc8053d6a67a2dcc90d9a204828b81000565ef89f004f79849b67d"
 preserve = true
 
 [[files]]
