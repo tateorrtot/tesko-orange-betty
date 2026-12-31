@@ -1170,6 +1170,11 @@ hash = "f799a40c37de87dbb8fdb1c63a4bb5a3453f41f7a45cf8979401272c7eff2470"
 metafile = true
 
 [[files]]
+file = "mods/dmr.pw.toml"
+hash = "f0849fc220ab38735f36e04cfeb3bebed09df20194199bcb542cfbf93a240a6e"
+metafile = true
+
+[[files]]
 file = "mods/draggable-lists-mc1-20-6-1-0-8-build-44.pw.toml"
 hash = "bbf8f5ac7c19b5eaba0355f0c7231e1fea6c337e96ddb740d38287ba5c09efa9"
 metafile = true
