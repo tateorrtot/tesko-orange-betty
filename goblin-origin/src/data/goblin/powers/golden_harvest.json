@@ -1,0 +1,28 @@
+{
+  "type": "origins:modify_harvest",
+  "hidden": true,
+  "allow": true,
+  "block_condition": {
+    "type": "origins:or",
+    "conditions": [
+      {
+        "type": "origins:in_tag",
+        "tag": "minecraft:needs_iron_tool"
+      },
+      {
+        "type": "origins:in_tag",
+        "tag": "minecraft:needs_stone_tool"
+      }
+    ]
+  },
+  "condition": {
+    "type": "origins:equipped_item",
+    "equipment_slot": "mainhand",
+    "item_condition": {
+      "type": "origins:ingredient",
+      "ingredient": {
+        "tag": "goblin:golden_tools"
+      }
+    }
+  }
+}

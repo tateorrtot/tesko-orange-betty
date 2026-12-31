@@ -1,0 +1,21 @@
+{
+  "type": "neoorigins:multiple",
+  "name": {
+    "text": "Stunted"
+  },
+  "description": {
+    "text": "Half the height of a human, with short legs that move twice as fast to keep up."
+  },
+  "size": {
+    "type": "neoorigins:size_scaling",
+    "scale": 0.5,
+    "modify_reach": false,
+    "reach_bonus": 0.5
+  },
+  "speed": {
+    "type": "neoorigins:attribute_modifier",
+    "attribute": "minecraft:generic.movement_speed",
+    "amount": 0.35,
+    "operation": "add_multiplied_base"
+  }
+}

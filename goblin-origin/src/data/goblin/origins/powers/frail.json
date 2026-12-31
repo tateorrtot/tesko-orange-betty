@@ -1,0 +1,12 @@
+{
+  "type": "neoorigins:attribute_modifier",
+  "name": {
+    "text": "Frail"
+  },
+  "description": {
+    "text": "-4 hearts. Without gold you are easy to kill."
+  },
+  "attribute": "minecraft:generic.max_health",
+  "amount": -8.0,
+  "operation": "add_value"
+}

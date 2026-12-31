@@ -1,0 +1,12 @@
+{
+  "type": "neoorigins:attribute_modifier",
+  "name": {
+    "text": "Nimble"
+  },
+  "description": {
+    "text": "Small but quick on your feet."
+  },
+  "attribute": "minecraft:generic.movement_speed",
+  "amount": 0.03,
+  "operation": "add_value"
+}

@@ -7,3 +7,4 @@ shaderpacks/*EuphoriaPatches*
 README.md
 config/almostunified/debug.json
 *.sh
+goblin-origin/

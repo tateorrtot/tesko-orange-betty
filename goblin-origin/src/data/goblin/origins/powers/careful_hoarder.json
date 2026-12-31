@@ -1,0 +1,16 @@
+{
+  "type": "neoorigins:quality_equipment",
+  "name": {
+    "text": "Careful Hoarder"
+  },
+  "description": {
+    "text": "Gold gear you craft or smith lasts four times as long."
+  },
+  "durability_multiplier": 3.0,
+  "bonus_mining_speed": 0.0,
+  "bonus_attack_damage": 0.0,
+  "bonus_armor_toughness": 0.0,
+  "item_condition": {
+    "tag": "goblin:golden_gear"
+  }
+}
