@@ -6,11 +6,21 @@
   "description": {
     "text": "Nearby gold flies to you. Toggle with the power key."
   },
-  "interval": 5,
+  "interval": 1,
   "toggleable": true,
-  "entity_action": {
-    "type": "neoorigins:execute_command",
-    "command": "execute as @e[type=item,distance=1.5..8] if items entity @s contents #goblin:hoard run tp @s ~ ~0.5 ~"
-  },
+  "entity_action": [
+    {
+      "type": "neoorigins:execute_command",
+      "command": "tag @s add goblin_hoarder"
+    },
+    {
+      "type": "neoorigins:execute_command",
+      "command": "execute as @e[type=item,distance=0.5..8] if items entity @s contents #goblin:hoard at @s facing entity @p[tag=goblin_hoarder] feet run tp @s ^ ^ ^0.35"
+    },
+    {
+      "type": "neoorigins:execute_command",
+      "command": "tag @s remove goblin_hoarder"
+    }
+  ],
   "cooldown_icon": "minecraft:gold_nugget"
 }

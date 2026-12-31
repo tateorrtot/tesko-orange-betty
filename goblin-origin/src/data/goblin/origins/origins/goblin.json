@@ -20,6 +20,8 @@
     "goblin:nimble",
     "goblin:stunted",
     "goblin:frail",
-    "goblin:green"
+    "goblin:base_metals",
+    "goblin:green",
+    "goblin:gold_trail"
   ]
 }

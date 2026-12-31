@@ -225,6 +225,7 @@ _version = 6
 			showGarbageCollectorWarning = true
 
 	[common.worldGenerator]
+		enableDistantGeneration = false
 		#
 		# How should distant generator progress be displayed? 
 		# 
@@ -351,6 +352,8 @@ _version = 6
 		generationCenterChunkX = 0
 
 [client]
+	# Distant Horizons is turned off by the modpack for performance (reset on every launch).
+	quickEnableRendering = false
 	#
 	# Should Distant Horizon's config button appear in Minecraft's options screen next to the fov slider?
 	showDhOptionsButtonInMinecraftUi = true

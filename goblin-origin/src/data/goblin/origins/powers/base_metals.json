@@ -1,0 +1,208 @@
+{
+  "type": "neoorigins:multiple",
+  "name": {
+    "text": "Base Metals"
+  },
+  "description": {
+    "text": "Non-gold weapons, tools and armor are 25% weaker."
+  },
+  "weapons": {
+    "type": "neoorigins:modify_damage",
+    "direction": "out",
+    "multiplier": 0.75,
+    "condition": {
+      "type": "neoorigins:equipped_item",
+      "equipment_slot": "mainhand",
+      "item_condition": {
+        "type": "neoorigins:and",
+        "conditions": [
+          {
+            "type": "neoorigins:or",
+            "conditions": [
+              {
+                "type": "neoorigins:ingredient",
+                "tag": "minecraft:swords"
+              },
+              {
+                "type": "neoorigins:ingredient",
+                "tag": "minecraft:axes"
+              }
+            ]
+          },
+          {
+            "type": "neoorigins:not",
+            "condition": {
+              "type": "neoorigins:ingredient",
+              "tag": "goblin:golden_weapons"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "tools": {
+    "type": "neoorigins:break_speed_modifier",
+    "multiplier": 0.75,
+    "condition": {
+      "type": "neoorigins:equipped_item",
+      "equipment_slot": "mainhand",
+      "item_condition": {
+        "type": "neoorigins:and",
+        "conditions": [
+          {
+            "type": "neoorigins:or",
+            "conditions": [
+              {
+                "type": "neoorigins:ingredient",
+                "tag": "minecraft:pickaxes"
+              },
+              {
+                "type": "neoorigins:ingredient",
+                "tag": "minecraft:shovels"
+              },
+              {
+                "type": "neoorigins:ingredient",
+                "tag": "minecraft:hoes"
+              },
+              {
+                "type": "neoorigins:ingredient",
+                "tag": "minecraft:axes"
+              }
+            ]
+          },
+          {
+            "type": "neoorigins:not",
+            "condition": {
+              "type": "neoorigins:ingredient",
+              "tag": "goblin:golden_tools"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "head_armor": {
+    "type": "neoorigins:attribute_modifier",
+    "attribute": "minecraft:generic.armor",
+    "amount": -0.0625,
+    "operation": "add_multiplied_total",
+    "condition": {
+      "type": "neoorigins:equipped_item",
+      "equipment_slot": "head",
+      "item_condition": {
+        "type": "neoorigins:and",
+        "conditions": [
+          {
+            "type": "neoorigins:or",
+            "conditions": [
+              {
+                "type": "neoorigins:ingredient",
+                "tag": "minecraft:enchantable/armor"
+              }
+            ]
+          },
+          {
+            "type": "neoorigins:not",
+            "condition": {
+              "type": "neoorigins:ingredient",
+              "tag": "goblin:golden_armor"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "chest_armor": {
+    "type": "neoorigins:attribute_modifier",
+    "attribute": "minecraft:generic.armor",
+    "amount": -0.0625,
+    "operation": "add_multiplied_total",
+    "condition": {
+      "type": "neoorigins:equipped_item",
+      "equipment_slot": "chest",
+      "item_condition": {
+        "type": "neoorigins:and",
+        "conditions": [
+          {
+            "type": "neoorigins:or",
+            "conditions": [
+              {
+                "type": "neoorigins:ingredient",
+                "tag": "minecraft:enchantable/armor"
+              }
+            ]
+          },
+          {
+            "type": "neoorigins:not",
+            "condition": {
+              "type": "neoorigins:ingredient",
+              "tag": "goblin:golden_armor"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "legs_armor": {
+    "type": "neoorigins:attribute_modifier",
+    "attribute": "minecraft:generic.armor",
+    "amount": -0.0625,
+    "operation": "add_multiplied_total",
+    "condition": {
+      "type": "neoorigins:equipped_item",
+      "equipment_slot": "legs",
+      "item_condition": {
+        "type": "neoorigins:and",
+        "conditions": [
+          {
+            "type": "neoorigins:or",
+            "conditions": [
+              {
+                "type": "neoorigins:ingredient",
+                "tag": "minecraft:enchantable/armor"
+              }
+            ]
+          },
+          {
+            "type": "neoorigins:not",
+            "condition": {
+              "type": "neoorigins:ingredient",
+              "tag": "goblin:golden_armor"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "feet_armor": {
+    "type": "neoorigins:attribute_modifier",
+    "attribute": "minecraft:generic.armor",
+    "amount": -0.0625,
+    "operation": "add_multiplied_total",
+    "condition": {
+      "type": "neoorigins:equipped_item",
+      "equipment_slot": "feet",
+      "item_condition": {
+        "type": "neoorigins:and",
+        "conditions": [
+          {
+            "type": "neoorigins:or",
+            "conditions": [
+              {
+                "type": "neoorigins:ingredient",
+                "tag": "minecraft:enchantable/armor"
+              }
+            ]
+          },
+          {
+            "type": "neoorigins:not",
+            "condition": {
+              "type": "neoorigins:ingredient",
+              "tag": "goblin:golden_armor"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

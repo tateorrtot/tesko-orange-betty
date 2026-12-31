@@ -4,7 +4,7 @@ license = "All Rights Reserved"
 
 [[mods]]
 modId = "goblin_origin"
-version = "1.1.1"
+version = "1.2.0"
 displayName = "Goblin Origin"
 description = "Gold-obsessed Goblin origin for NeoOrigins, made for tesko-orange-betty. Based on the Goblin from Medieval Origins Revival."
 

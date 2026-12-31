@@ -6,7 +6,7 @@ hash = "3547dd341c2a3f59592e804c6755496e8e44170b4e1d73c63730c87f2f72f48c"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "953a55dca997b6cfbecee3883e98362f825c3e933c55d48f16e84a186ad7b8a2"
+hash = "680eb7d85b534b57bbf87fb2fd21af4ab1249e9d8863918efd85b4b253c29a35"
 
 [[files]]
 file = "config/MouseTweaks.cfg"
@@ -1301,7 +1301,7 @@ metafile = true
 
 [[files]]
 file = "mods/goblin-origin.jar"
-hash = "0d62e35e4e498f3422f2283da9b59638329c5630fb9a064d5947ace94eafd99d"
+hash = "367996518d2702134819fb1f443dd2d09818562b84bf5e07609ae96592e88d23"
 
 [[files]]
 file = "mods/horseman-neoforge-1-21-1-1-5-15.pw.toml"
@@ -1641,6 +1641,11 @@ metafile = true
 file = "mods/zeta-1-1-41.pw.toml"
 hash = "85ff921a0c14b47fb459ab4d6f1dcefb3b94ce78df80d1763735e8d6d5dc6529"
 metafile = true
+
+[[files]]
+file = "options.txt"
+hash = "a7a7c1633de7a85f4a1a3bc5a437fa9bf6a71b08b41b38b5fab4292a0c106047"
+preserve = true
 
 [[files]]
 file = "resourcepacks/better-leaves-9-6.pw.toml"
