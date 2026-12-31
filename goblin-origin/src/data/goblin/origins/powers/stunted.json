@@ -4,7 +4,7 @@
     "text": "Stunted"
   },
   "description": {
-    "text": "Half the height of a human, with short legs that move twice as fast to keep up."
+    "text": "50% the size of a normal player."
   },
   "size": {
     "type": "neoorigins:size_scaling",

@@ -3,13 +3,16 @@
     "text": "Goblin"
   },
   "description": {
-    "text": "Obsessed with gold and treasure. Tiny, quick and frail, but strong while dressed and armed in gold. Gold gear lasts far longer in your hands, and gold tools can mine anything iron can. Gold you drop flies back to you."
+    "text": "A tiny, gold-obsessed hoarder. Frail without gold, but fierce when dressed and armed in it."
   },
   "icon": "minecraft:golden_helmet",
-  "impact": "low",
+  "impact": "medium",
   "order": 200,
   "powers": [
-    "goblin:greedy",
+    "goblin:gilded_armor",
+    "goblin:golden_hoard",
+    "goblin:gilded_blade",
+    "goblin:gold_digger",
     "goblin:golden_harvest",
     "goblin:careful_hoarder",
     "goblin:hoard_sense",

@@ -1,0 +1,29 @@
+{
+  "type": "neoorigins:multiple",
+  "name": {
+    "text": "Gilded Blade"
+  },
+  "description": {
+    "text": "Gold weapons deal 50% more damage."
+  },
+  "main": {
+    "type": "neoorigins:attribute_modifier",
+    "attribute": "minecraft:generic.attack_damage",
+    "amount": 0.5,
+    "operation": "add_multiplied_base",
+    "equipment_condition": {
+      "slot": "mainhand",
+      "tag": "goblin:golden_weapons"
+    }
+  },
+  "off": {
+    "type": "neoorigins:attribute_modifier",
+    "attribute": "minecraft:generic.attack_damage",
+    "amount": 0.35,
+    "operation": "add_multiplied_base",
+    "equipment_condition": {
+      "slot": "offhand",
+      "tag": "goblin:golden_weapons"
+    }
+  }
+}

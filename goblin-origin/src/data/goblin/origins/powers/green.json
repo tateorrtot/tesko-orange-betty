@@ -6,7 +6,9 @@
   "description": {
     "text": "Your skin has a green tint."
   },
-  "red": 0.94,
-  "green": 1.0,
-  "blue": 0.94
+  "red": 0.55,
+  "green": 0.9,
+  "blue": 0.5,
+  "hidden": true,
+  "alpha": 1.0
 }

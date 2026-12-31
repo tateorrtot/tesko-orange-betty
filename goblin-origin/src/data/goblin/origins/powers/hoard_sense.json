@@ -4,11 +4,10 @@
     "text": "Hoard Sense"
   },
   "description": {
-    "text": "Gold within 8 blocks flies to you: nuggets, ingots, raw gold, ore, blocks, gold gear and golden food. Nothing else. Press the power key to switch it off, for example to barter with piglins."
+    "text": "Nearby gold flies to you. Toggle with the power key."
   },
   "interval": 5,
   "toggleable": true,
-  "cooldown_icon": "minecraft:gold_nugget",
   "entity_action": {
     "type": "neoorigins:execute_command",
     "command": "execute as @e[type=item,distance=1.5..8] if items entity @s contents #goblin:hoard run tp @s ~ ~0.5 ~"

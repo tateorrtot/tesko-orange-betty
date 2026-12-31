@@ -1,0 +1,69 @@
+{
+  "type": "neoorigins:multiple",
+  "name": {
+    "text": "Gilded Armor"
+  },
+  "description": {
+    "text": "+2 max health per gold armor piece."
+  },
+  "helmet_health": {
+    "type": "neoorigins:attribute_modifier",
+    "attribute": "minecraft:generic.max_health",
+    "amount": 2,
+    "operation": "add_value",
+    "equipment_condition": {
+      "slot": "head",
+      "tag": "goblin:golden_armor"
+    }
+  },
+  "chest_health": {
+    "type": "neoorigins:attribute_modifier",
+    "attribute": "minecraft:generic.max_health",
+    "amount": 2,
+    "operation": "add_value",
+    "equipment_condition": {
+      "slot": "chest",
+      "tag": "goblin:golden_armor"
+    }
+  },
+  "chest_armor": {
+    "type": "neoorigins:attribute_modifier",
+    "attribute": "minecraft:generic.armor",
+    "amount": 0.15,
+    "operation": "add_multiplied_base",
+    "equipment_condition": {
+      "slot": "chest",
+      "tag": "goblin:golden_armor"
+    }
+  },
+  "legs_health": {
+    "type": "neoorigins:attribute_modifier",
+    "attribute": "minecraft:generic.max_health",
+    "amount": 2,
+    "operation": "add_value",
+    "equipment_condition": {
+      "slot": "legs",
+      "tag": "goblin:golden_armor"
+    }
+  },
+  "feet_health": {
+    "type": "neoorigins:attribute_modifier",
+    "attribute": "minecraft:generic.max_health",
+    "amount": 2,
+    "operation": "add_value",
+    "equipment_condition": {
+      "slot": "feet",
+      "tag": "goblin:golden_armor"
+    }
+  },
+  "feet_armor": {
+    "type": "neoorigins:attribute_modifier",
+    "attribute": "minecraft:generic.armor",
+    "amount": 0.15,
+    "operation": "add_multiplied_base",
+    "equipment_condition": {
+      "slot": "feet",
+      "tag": "goblin:golden_armor"
+    }
+  }
+}

@@ -4,7 +4,7 @@
     "text": "Careful Hoarder"
   },
   "description": {
-    "text": "Gold gear you craft or smith lasts four times as long."
+    "text": "Gold gear you craft lasts 4x longer."
   },
   "durability_multiplier": 3.0,
   "bonus_mining_speed": 0.0,

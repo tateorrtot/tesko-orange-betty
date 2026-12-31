@@ -1,0 +1,29 @@
+{
+  "type": "neoorigins:multiple",
+  "name": {
+    "text": "Gold Digger"
+  },
+  "description": {
+    "text": "Gold tools mine faster, reach further, and can mine anything iron can."
+  },
+  "reach": {
+    "type": "neoorigins:attribute_modifier",
+    "attribute": "minecraft:player.block_interaction_range",
+    "amount": 1,
+    "operation": "add_value",
+    "equipment_condition": {
+      "slot": "mainhand",
+      "tag": "goblin:golden_tools"
+    }
+  },
+  "speed": {
+    "type": "neoorigins:attribute_modifier",
+    "attribute": "minecraft:player.block_break_speed",
+    "amount": 1,
+    "operation": "add_value",
+    "equipment_condition": {
+      "slot": "mainhand",
+      "tag": "goblin:golden_tools"
+    }
+  }
+}

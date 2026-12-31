@@ -4,7 +4,7 @@
     "text": "Nimble"
   },
   "description": {
-    "text": "Small but quick on your feet."
+    "text": "Moves faster than a normal human."
   },
   "attribute": "minecraft:generic.movement_speed",
   "amount": 0.03,
