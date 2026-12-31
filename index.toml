@@ -1301,7 +1301,7 @@ metafile = true
 
 [[files]]
 file = "mods/goblin-origin.jar"
-hash = "a01c7e9d91f7d93f18b71553c51ed8eb3b5dfb5b1c8c54e683273c414ea31d66"
+hash = "0d62e35e4e498f3422f2283da9b59638329c5630fb9a064d5947ace94eafd99d"
 
 [[files]]
 file = "mods/horseman-neoforge-1-21-1-1-5-15.pw.toml"

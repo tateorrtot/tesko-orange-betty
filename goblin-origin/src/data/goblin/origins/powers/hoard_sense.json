@@ -11,5 +11,6 @@
   "entity_action": {
     "type": "neoorigins:execute_command",
     "command": "execute as @e[type=item,distance=1.5..8] if items entity @s contents #goblin:hoard run tp @s ~ ~0.5 ~"
-  }
+  },
+  "cooldown_icon": "minecraft:gold_nugget"
 }
