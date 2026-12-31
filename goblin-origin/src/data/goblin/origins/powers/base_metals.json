@@ -26,6 +26,14 @@
               {
                 "type": "neoorigins:ingredient",
                 "tag": "minecraft:axes"
+              },
+              {
+                "type": "neoorigins:ingredient",
+                "tag": "minecraft:spears"
+              },
+              {
+                "type": "neoorigins:ingredient",
+                "tag": "c:tools/knife"
               }
             ]
           },

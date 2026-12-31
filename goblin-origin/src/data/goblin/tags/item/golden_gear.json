@@ -3,6 +3,10 @@
     "#goblin:golden_armor",
     "#goblin:golden_weapons",
     "#goblin:golden_tools",
-    "minecraft:golden_horse_armor"
+    "minecraft:golden_horse_armor",
+    {
+      "id": "minecraft:golden_nautilus_armor",
+      "required": false
+    }
   ]
 }

@@ -16,6 +16,26 @@
     "minecraft:clock",
     "minecraft:bell",
     "minecraft:light_weighted_pressure_plate",
-    "minecraft:powered_rail"
+    "minecraft:powered_rail",
+    {
+      "id": "create:golden_sheet",
+      "required": false
+    },
+    {
+      "id": "create:crushed_raw_gold",
+      "required": false
+    },
+    {
+      "id": "createaddition:gold_rod",
+      "required": false
+    },
+    {
+      "id": "createaddition:gold_wire",
+      "required": false
+    },
+    {
+      "id": "atmospheric:golden_dragon_fruit",
+      "required": false
+    }
   ]
 }
