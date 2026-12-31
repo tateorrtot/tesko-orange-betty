@@ -320,30 +320,6 @@ file = "config/createdieselgenerators-server.toml"
 hash = "aa091275a2ce5469c65cc00293ac36bf6ac8ca0529e20f2859424f586aa6472c"
 
 [[files]]
-file = "config/createnuclear-client.toml"
-hash = "a6db60822c4eb16734811f847f93b99a79e3fe16db71a8c1874746e8682da457"
-
-[[files]]
-file = "config/createnuclear-common.toml"
-hash = "63419ce6dbd93b999823307b534b7f363706bfc049c9b6a9fb6c6434e5e5afae"
-
-[[files]]
-file = "config/createnuclear-server.toml"
-hash = "241118cca5d7049216074fb45474b7a7f965507d55ee45162605f831c0e9cf89"
-
-[[files]]
-file = "config/createnuclear-telemetry-environment.toml"
-hash = "07f6cf36e2e217a0b8bd691fd6bd2fafe25fc83fc0adaf9d92bf581760fd51b8"
-
-[[files]]
-file = "config/createnuclear-telemetry-reactor.toml"
-hash = "41a4fbf7bb11b6ac264a75bd8df63da1b2df4de81cf42327a465c594e9b4302a"
-
-[[files]]
-file = "config/createnuclear-telemetry.toml"
-hash = "0dd8c85984c93991f042362d625928e24b9a7df559b8d3fc4670eef0c0207819"
-
-[[files]]
 file = "config/createpropulsion-client.toml"
 hash = "39029971c31577711bdaa9acb85b5f4d1ecd08a7c82240e05c9a164bb70aa231"
 
@@ -541,30 +517,6 @@ file = "config/iris_bonk-client.toml"
 hash = "e090c634fed0924cc0dbf347872877e6cc239493dc310c695dfd0fcc59404b14"
 
 [[files]]
-file = "config/irons_artifice-client.toml"
-hash = "90183b6f1cf7f48e119e82ab297ce6eddfc3193987e6a39cfc095fd780a9f96d"
-
-[[files]]
-file = "config/irons_artifice-server.toml"
-hash = "f7f6e254876cbbca4b408aa3dd54bb9eeb3844b732cc68515e11a9df95ac9348"
-
-[[files]]
-file = "config/irons_spellbooks-client.toml"
-hash = "6beb668c942a607fd602e65ebec4281939eb0122c4fff02f01336bb47d257963"
-
-[[files]]
-file = "config/irons_spellbooks-server.toml"
-hash = "60433b671b895f0de388c1baa7aeb7c1dcd2dbd93622e0f3d7128b77daf8be11"
-
-[[files]]
-file = "config/irons_spellbooks_spell_config/global_config.json"
-hash = "7a8fd5e37e183cccd59a72a4af0b9e1fe1b4d930cd034b2f11da7307a8741580"
-
-[[files]]
-file = "config/irons_spellbooks_spell_config/irons_spellbooks/example.txt"
-hash = "fdcc02235a160f06a4e8dc83dcd8629795da248bcbd2f43c3eebad33ff1d50b4"
-
-[[files]]
 file = "config/iteminteractions-client.toml"
 hash = "4f0a6f90652668b77a29f2629150f67d155ad3a65d7e344046b3494f6cd191a2"
 
@@ -718,7 +670,7 @@ hash = "3d626a28c780c6ff977a43d195335c066d48f4c1e4052a51c6339f86e5975791"
 
 [[files]]
 file = "config/naturalist-server.toml"
-hash = "9cbe53b84009bfdfa224ea2c770f854c6c5d3dc31ba56d6b132100d8616c5358"
+hash = "4d7e1661fafdc433a326b5c9efe1413695033da325d46c9193a4d25717f48dfb"
 
 [[files]]
 file = "config/neapolitan-common.toml"
@@ -782,7 +734,7 @@ hash = "55affffe67e84dfe11e590769e235aee999b77f9484a3adf7ee8247a9f3d35ba"
 
 [[files]]
 file = "config/quark-common.toml"
-hash = "6bc15c6313a8f21e058c11866f74f11fd835cff12291982fa42df92e4b4495ac"
+hash = "5b61347501ec927529a798e317a969cf78fbc2bbed637064dbd8208f7de620b9"
 
 [[files]]
 file = "config/repurposed_structures-neoforge/modded_loot.toml"

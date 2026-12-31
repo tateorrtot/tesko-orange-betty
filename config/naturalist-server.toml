@@ -10,7 +10,7 @@
 		giant_isopod_removed = false
 		great_white_shark_removed = false
 		giant_lobster_removed = false
-		jellyfish_removed = false
+		jellyfish_removed = true
 		lobster_removed = false
 		manatee_removed = false
 		piranha_removed = false
@@ -30,8 +30,8 @@
 		boar_removed = false
 		capybara_removed = false
 		crab_removed = false
-		deer_removed = false
-		duck_removed = false
+		deer_removed = true
+		duck_removed = true
 		elephant_removed = false
 		forest_fox_removed = false
 		forest_rabbit_removed = false
@@ -48,15 +48,15 @@
 		moose_removed = false
 		ostrich_removed = false
 		raccoon_removed = false
-		rat_removed = false
+		rat_removed = true
 		rhino_removed = false
 		skunk_removed = false
 		snake_removed = false
 		tiger_removed = false
 		tortoise_removed = false
-		turkey_removed = false
+		turkey_removed = true
 		vulture_removed = false
-		zebra_removed = false
+		zebra_removed = true
 
 	[disable_mobs.bugs]
 		ant_removed = false
@@ -65,7 +65,7 @@
 		dragonfly_removed = false
 		firefly_removed = false
 		jungle_scorpion_removed = false
-		snail_removed = false
+		snail_removed = true
 
 [behavior]
 	snail_crushing = false
