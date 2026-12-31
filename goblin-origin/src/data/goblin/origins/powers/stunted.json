@@ -4,11 +4,11 @@
     "text": "Stunted"
   },
   "description": {
-    "text": "50% the size of a normal player."
+    "text": "75% the size of a normal player."
   },
   "size": {
     "type": "neoorigins:size_scaling",
-    "scale": 0.5,
+    "scale": 0.75,
     "modify_reach": false,
     "reach_bonus": 0.5
   },
