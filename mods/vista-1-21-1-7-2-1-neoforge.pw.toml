@@ -1,0 +1,13 @@
+name = "vista-1.21.1-7.2.1-neoforge"
+filename = "vista-1.21.1-7.2.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/zuARv1N7/versions/L57XaUAG/vista-1.21.1-7.2.1-neoforge.jar"
+hash-format = "sha512"
+hash = "4230c96d24b227a4ab7f91dcff823dba55737cb5262ca3764a2f2d3cb7d5e9a24e8c29e6b96b23b42c327cab42dfebfe26e778265e06c030cb4c39e71744b832"
+
+[update]
+[update.modrinth]
+mod-id = "zuARv1N7"
+version = "L57XaUAG"

@@ -1,0 +1,13 @@
+name = "neoorigins-3.0.4+1.21.1"
+filename = "neoorigins-3.0.4+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/RUtQ9kfe/versions/w2LTBMhC/neoorigins-3.0.4%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "894bb9d9faed2e2a191a5262bf8728e4d0aad752ed3badbb8f03dc0f075459e13e01382b0c9e936340611a8bfe8a996e17fa836ef5215b8edfd0c331b87b5de5"
+
+[update]
+[update.modrinth]
+mod-id = "RUtQ9kfe"
+version = "w2LTBMhC"

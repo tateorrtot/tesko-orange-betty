@@ -1,0 +1,7 @@
+#Replace the NeoOrigins origin/class selection screen with the classic vanilla-style window.
+classic_picker = true
+#Replace the NeoOrigins origin info screen with the classic vanilla-style window.
+classic_info = true
+#Look of the classic screens: WINDOW (one origin at a time) or GRID (tiles grouped by impact).
+#Allowed Values: WINDOW, GRID
+style = "WINDOW"

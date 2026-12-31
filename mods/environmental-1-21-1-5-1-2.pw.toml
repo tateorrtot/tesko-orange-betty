@@ -1,0 +1,13 @@
+name = "environmental-1.21.1-5.1.2"
+filename = "environmental-1.21.1-5.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/OqtiAZcV/versions/erkBd8nf/environmental-1.21.1-5.1.2.jar"
+hash-format = "sha512"
+hash = "bf65fa605d0764f30e35df58465cadd2fd18f74f95f33d0eea463315bdcd5c041058ba7356381a4c601937d15f7dfae692bf4835e7560ced59824f06b937a21e"
+
+[update]
+[update.modrinth]
+mod-id = "OqtiAZcV"
+version = "erkBd8nf"

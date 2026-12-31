@@ -1,0 +1,13 @@
+name = "tesko-orange-betty"
+author = "tateorrtot"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "e79b1a2094d468a24e91456808f03de9c099a1fe75020ed3341eb3f52236eb6b"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.269"

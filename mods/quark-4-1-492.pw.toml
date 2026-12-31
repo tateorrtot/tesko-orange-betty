@@ -1,0 +1,13 @@
+name = "Quark-4.1-492"
+filename = "Quark-4.1-492.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/qnQsVE2z/versions/net2Kw9Y/Quark-4.1-492.jar"
+hash-format = "sha512"
+hash = "f7b56aa2279bf27a4d421355babff9d195fff5244b965b988c2d0c3cc751f32012e6885288eb7380b6578be718625ce47ab476bd8d53f63f9216749c3f88c03b"
+
+[update]
+[update.modrinth]
+mod-id = "qnQsVE2z"
+version = "net2Kw9Y"
