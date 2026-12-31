@@ -1330,8 +1330,18 @@ hash = "b0ff449f0927159485e087c57f33c0b237e58553a9c79a5fe15e4ece942d14e1"
 metafile = true
 
 [[files]]
+file = "mods/just-zoom.pw.toml"
+hash = "4c64dc39ebe1d44d39b5876848695d3f8d4670be71019509bf74905309ac2791"
+metafile = true
+
+[[files]]
 file = "mods/kiwi-1-21-1-neoforge-15-8-9.pw.toml"
 hash = "13fb771ff5fe19baea4a7dc05fdab853e466081ca859c7aeb5ba763a4f821f35"
+metafile = true
+
+[[files]]
+file = "mods/konkrete.pw.toml"
+hash = "054a1887da4f14b791910660a2a7a2035ac1382461b881a65fe07b224c03735f"
 metafile = true
 
 [[files]]
