@@ -364,18 +364,6 @@ file = "config/easyanvils-server.toml"
 hash = "a5ccc7c1080a0f8a33d45ebb941b38dc607597ade1d128cba504a9cc1a873766"
 
 [[files]]
-file = "config/easymagic-client.toml"
-hash = "2ad457c78882a34057f2fb5748398e9614a7fb5e491e8a868534de40cd2c1c6d"
-
-[[files]]
-file = "config/easymagic-common.toml"
-hash = "7a98b95d82e470d071fd0f51d97f4fceb59f7de4af3129e9447f7241f8cac700"
-
-[[files]]
-file = "config/easymagic-server.toml"
-hash = "b2860a71cdc35a6f3cee847622a7085c35d3691f26ca7b4c84098e14bc4369dc"
-
-[[files]]
 file = "config/emf_compat.json"
 hash = "840e66ab53723e91c5d48bb2f8d495860a55e24364bace65b06d25a731097643"
 
@@ -734,7 +722,7 @@ hash = "55affffe67e84dfe11e590769e235aee999b77f9484a3adf7ee8247a9f3d35ba"
 
 [[files]]
 file = "config/quark-common.toml"
-hash = "5b61347501ec927529a798e317a969cf78fbc2bbed637064dbd8208f7de620b9"
+hash = "c095d20cc364fa9ca6efbe1824e80bdf461189d9f9339648c7a333b5e0cab19c"
 
 [[files]]
 file = "config/repurposed_structures-neoforge/modded_loot.toml"
@@ -1148,11 +1136,6 @@ metafile = true
 [[files]]
 file = "mods/easyanvils-v21-1-0-1-21-1-neoforge.pw.toml"
 hash = "3a6153dd8eb3ae00eca980055f439f9bd1f6b488ceb683293379f88c94973d4a"
-metafile = true
-
-[[files]]
-file = "mods/easymagic-v21-1-4-1-21-1-neoforge.pw.toml"
-hash = "01e46c8099faafaa95e94c8cfe506528b992d65a15f838d4c79fa7bdb5a0f20a"
 metafile = true
 
 [[files]]
@@ -1597,6 +1580,61 @@ metafile = true
 file = "mods/zeta-1-1-41.pw.toml"
 hash = "85ff921a0c14b47fb459ab4d6f1dcefb3b94ce78df80d1763735e8d6d5dc6529"
 metafile = true
+
+[[files]]
+file = "moonlight-global-datapacks/repurposed-structures-better-desert-temples-compat.pw.toml"
+hash = "d184b394e4f2033fb1119487b0453d48f032f579c1e9f997d0f23cb7369d7dcf"
+metafile = true
+
+[[files]]
+file = "moonlight-global-datapacks/repurposed-structures-better-dungeons-compat.pw.toml"
+hash = "7eb564ad28701496eaa9c017a789dd937d2d1b08fb233b50e583c8335995ab6a"
+metafile = true
+
+[[files]]
+file = "moonlight-global-datapacks/repurposed-structures-better-jungle-temples.pw.toml"
+hash = "487c3981503466954f5560f46cb44900e0f5558231f27d91f97eb89adc23b11f"
+metafile = true
+
+[[files]]
+file = "moonlight-global-datapacks/repurposed-structures-better-nether-fortress-compat.pw.toml"
+hash = "650b246e273d6089c12ec202a9e7c872343e44761489a47e942e6964768c07c7"
+metafile = true
+
+[[files]]
+file = "moonlight-global-datapacks/repurposed-structures-better-ocean-monuments-compat.pw.toml"
+hash = "d08e4315a146e5ae5b45966e72f9dff09e21021b108c783b8d8a476295f33c31"
+metafile = true
+
+[[files]]
+file = "moonlight-global-datapacks/repurposed-structures-better-strongholds-compat.pw.toml"
+hash = "f49a8112a8cdd7d67c62b1fd08a1234f2b09c32a8cb95bb9e3e9f93c5ed83c5c"
+metafile = true
+
+[[files]]
+file = "moonlight-global-datapacks/repurposed-structures-better-witch-huts-compat.pw.toml"
+hash = "5bd8980b306b8a6f825e446dfe51b81c2b65829bb7d5074e6bb1f69ef82b61ca"
+metafile = true
+
+[[files]]
+file = "moonlight-global-datapacks/tesko-no-duplicate-structures/data/nova_structures/worldgen/structure/mangrove_witch_hut.json"
+hash = "79c170afc02542b2036213181335b511d74c21e417d3f2478ff3d81856255e03"
+
+[[files]]
+file = "moonlight-global-datapacks/tesko-no-duplicate-structures/data/nova_structures/worldgen/structure/village_birch.json"
+hash = "7b4ff4cefe1fa01383e82e6f434dc3b8fe15156ebf09d4f466aee695e9c8de32"
+
+[[files]]
+file = "moonlight-global-datapacks/tesko-no-duplicate-structures/data/nova_structures/worldgen/structure/village_jungle.json"
+hash = "1e7d1f609a53a41d868fc776bf80c216bcc2dd1e48cb00130c09c35c94c340c9"
+
+[[files]]
+file = "moonlight-global-datapacks/tesko-no-duplicate-structures/data/nova_structures/worldgen/structure/village_swamp.json"
+hash = "2b159b0f0f6136537f63e0830c91189cfe85e1ad8db01d4fab96b333a87f80f4"
+
+[[files]]
+file = "moonlight-global-datapacks/tesko-no-duplicate-structures/pack.mcmeta"
+hash = "3325e6465c501f7f814d615e9144f5b81dabafe1cef55d89b71f1191bffc0df1"
 
 [[files]]
 file = "options.txt"

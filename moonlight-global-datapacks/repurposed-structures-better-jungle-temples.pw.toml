@@ -1,0 +1,13 @@
+name = "Repurposed Structures - Better Jungle Temples Compat"
+filename = "Repurposed_Structures-Better_Jungle_Temples_v8.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/gAvG8ZeC/versions/Z6XHXLYa/Repurposed_Structures-Better_Jungle_Temples_v8.zip"
+hash-format = "sha512"
+hash = "837d52de7d70920c5612020d107f4e04c47a990ca068b0b0624c0bfb44587cc6aee20f1ffd268db056d6909b5d3bb27beb9b0290d745c670a000d915a9f3c331"
+
+[update]
+[update.modrinth]
+mod-id = "gAvG8ZeC"
+version = "Z6XHXLYa"

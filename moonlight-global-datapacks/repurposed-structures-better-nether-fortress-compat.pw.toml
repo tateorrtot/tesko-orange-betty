@@ -1,0 +1,13 @@
+name = "Repurposed Structures - Better Nether Fortress Compat"
+filename = "Repurposed_Structures-Better_Nether_Fortress_v14.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/7vT7Bwz9/versions/bz0DOPF9/Repurposed_Structures-Better_Nether_Fortress_v14.zip"
+hash-format = "sha512"
+hash = "6d568e27dc499d3c0e68f0fce931a917d6b516d62ce7b261205e7176bf59387d3bab0709445d26bc0783fec8e613d7eec6cca20c329f0ebd18284ee2a14e7d7d"
+
+[update]
+[update.modrinth]
+mod-id = "7vT7Bwz9"
+version = "bz0DOPF9"

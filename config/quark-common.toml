@@ -333,7 +333,7 @@
 	"Ambient Discs" = true
 	"Ancient Tomes" = true
 	"Beacon Redirection" = true
-	"Bottled Cloud" = false
+	"Bottled Cloud" = true
 	"Color Runes" = true
 	"Endermosh Music Disc" = true
 	"Parrot Eggs" = true
@@ -792,7 +792,7 @@
 	"Chorus Vegetation" = true
 	Corundum = true
 	"Fairy Rings" = true
-	"Fallen Logs" = false
+	"Fallen Logs" = true
 	"Glimmering Weald" = true
 	"Monster Box" = true
 	"Nether Obsidian Spikes" = true
@@ -1911,7 +1911,7 @@
 	Backpack = true
 	Crate = true
 	Magnets = true
-	"Matrix Enchanting" = false
+	"Matrix Enchanting" = true
 	Pipes = false
 	"Tiny Potato" = true
 	"Totem Of Holding" = true
