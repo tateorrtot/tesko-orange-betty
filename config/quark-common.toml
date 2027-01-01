@@ -119,7 +119,7 @@
 	"Soul Sandstone" = true
 	Stools = false
 	"Sturdy Stone" = true
-	Thatch = true
+	Thatch = false
 	"Variant Bookshelves" = true
 	"Variant Chests" = true
 	"Variant Furnaces" = true
@@ -305,7 +305,7 @@
 		"Enable Shulker Box Interaction" = false
 		"Enable Lava Interaction" = true
 		"Allow Opening Shulker Boxes" = false
-		"Allow Rotating Bundles" = true
+		"Allow Rotating Bundles" = false
 		#Set this to true to use left clicks instead of right clicks for all Expanded Item Interactions. Some JEI hints may be incorrect if this is enabled
 		"Invert Clicks" = false
 
@@ -1217,7 +1217,7 @@
 	[world.new_stone_types]
 		"Enable Limestone" = false
 		"Enable Jasper" = true
-		"Enable Shale" = true
+		"Enable Shale" = false
 		"Enable Myalite" = true
 		"Add New Stones To Mason Trades" = true
 

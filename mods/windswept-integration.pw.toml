@@ -1,0 +1,13 @@
+name = "Windswept Integration"
+filename = "windswept_integration-1.21.1-2.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/36nzGOd0/versions/S5W1ZlwR/windswept_integration-1.21.1-2.0.0.jar"
+hash-format = "sha512"
+hash = "32f534089e04c02ae1ba1034c1a651310a46198b5fbc15e1a0d21727dc45d722e8892f45f789dcb18e5b7f8a7511831f90fccc1fd5d6252fabcb7c27dd5e1e4a"
+
+[update]
+[update.modrinth]
+mod-id = "36nzGOd0"
+version = "S5W1ZlwR"

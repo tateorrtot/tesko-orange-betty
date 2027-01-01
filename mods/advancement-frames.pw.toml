@@ -1,0 +1,13 @@
+name = "Advancement Frames"
+filename = "advancementframes-1.21-2.3.2-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/zUBn5hHr/versions/i2xap7tZ/advancementframes-1.21-2.3.2-neoforge.jar"
+hash-format = "sha512"
+hash = "d4220bfbb06db0adf0dd981ba53243086f406241883c09e7772e6c16176f0dec640bdbb2ed033efa0207f263f38006baea27e86c68a4fb54a686f481153b6ea8"
+
+[update]
+[update.modrinth]
+mod-id = "zUBn5hHr"
+version = "i2xap7tZ"

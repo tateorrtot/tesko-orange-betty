@@ -721,7 +721,7 @@ hash = "55affffe67e84dfe11e590769e235aee999b77f9484a3adf7ee8247a9f3d35ba"
 
 [[files]]
 file = "config/quark-common.toml"
-hash = "498f35d02f4c6613aec968839e7c2d2d4d679f6f5b3d925d15529083f571d6de"
+hash = "5f88d8cf5ef5203333e2cd234bd28a3d507185cde597e460c35ec07716a1d3ce"
 
 [[files]]
 file = "config/repurposed_structures-neoforge/modded_loot.toml"
@@ -818,7 +818,7 @@ hash = "23b509c95df546e239ae891136933a65a580448954e61eb11071de1ba406b3f7"
 
 [[files]]
 file = "config/vanillabackport-common.toml"
-hash = "a7a8f1d8bb8c87e6eee42ae6f87dc63506be52db2bdc772044b8fe04bd2aeb80"
+hash = "1cc7f7fd6b9a7212de3329d52d5050ed5c554d8c0714613135565593e1b007b4"
 
 [[files]]
 file = "config/vista-client.toml"
@@ -878,6 +878,11 @@ hash = "59a2b5a079a6b02a13f28bfcc355f5d9da257124d92cff93b3d3be30a8284102"
 metafile = true
 
 [[files]]
+file = "mods/advancement-frames.pw.toml"
+hash = "22baab42f609e2023effa9655b316bf861595d8ce7ab0eda78d71f251f2953f8"
+metafile = true
+
+[[files]]
 file = "mods/aeroworks-1-5-0.pw.toml"
 hash = "2d82ed3e5156748af6e5ef35bc638b476758b829159a7d9439ede7c86908455e"
 metafile = true
@@ -923,6 +928,36 @@ hash = "5654bb4d0618860abe3f10413034f2f4246c541642043f0240406fdc2b32f223"
 metafile = true
 
 [[files]]
+file = "mods/ars-additions.pw.toml"
+hash = "08f46822b355882721807489cbf64a7e8ac03efc1476136e60acbc8dd7dc2880"
+metafile = true
+
+[[files]]
+file = "mods/ars-creo.pw.toml"
+hash = "e735b472ad5c38359636d5abb84ed1baeb461f72aa19c324c349543823a16188"
+metafile = true
+
+[[files]]
+file = "mods/ars-elemental.pw.toml"
+hash = "86b9cdf7342f5d1d3be84b989fba14d92b8f27849b4384f53c0d3af0151d308e"
+metafile = true
+
+[[files]]
+file = "mods/ars-nouveau.pw.toml"
+hash = "9e488ed9c3c342d69f985178c7a88c7f91468d2d9c67b10a2b24263f3fab05a7"
+metafile = true
+
+[[files]]
+file = "mods/ars-sable.pw.toml"
+hash = "2175c73b1d107c353dd3af6ade8faa75bec7a351d4363fe4086ef04ff9855b6c"
+metafile = true
+
+[[files]]
+file = "mods/arsdelight.pw.toml"
+hash = "0ba51cb8b71bfbc475483ae0d1e91f2a18c568f4c806ff27d0cbda2a54e893c9"
+metafile = true
+
+[[files]]
 file = "mods/artifacts-neoforge-13-2-5.pw.toml"
 hash = "1d2b90d52fbf37ff8bedb62a0695a0296812b394a166b3e662b66f4963fc0aa0"
 metafile = true
@@ -950,6 +985,11 @@ metafile = true
 [[files]]
 file = "mods/berry-good-1-21-1-8-0-2.pw.toml"
 hash = "7547eb6aa4da659ab73665ed576547e69c0b51644ae49820a6beaf0b35eef824"
+metafile = true
+
+[[files]]
+file = "mods/betterf3.pw.toml"
+hash = "c9aca350959a8936b054c7164fb55d789ab1e0d38cff2af48b78f70af2bc0c6d"
 metafile = true
 
 [[files]]
@@ -1008,6 +1048,11 @@ hash = "004d74bf0fb25b619e2d6c925b90dc77afe35c01998480a2bb9a9be1dbab6bd9"
 metafile = true
 
 [[files]]
+file = "mods/chunky.pw.toml"
+hash = "68cc51e721e993a8b7a2cbaf45369933b22b07a9c82327ab14757ee10684aa81"
+metafile = true
+
+[[files]]
 file = "mods/clayworks-1-21-1-4-0-4.pw.toml"
 hash = "cc6f94c6074dc35944bbcf3e483f3ec62a1c0dfcd306e139e8ddd1c12fea4c20"
 metafile = true
@@ -1023,6 +1068,11 @@ hash = "64eb8d2b9e40930abbc59dcab560ef65ef38fd769e11cb2b27949a2e4fc478db"
 metafile = true
 
 [[files]]
+file = "mods/comforts.pw.toml"
+hash = "36f2f6e74b7dbeccb504572d47006582207544fa234a095093b97adfc7ecd5ac"
+metafile = true
+
+[[files]]
 file = "mods/companion-1-21-1-neoforge-6-3-1.pw.toml"
 hash = "d8a01abd64f85f4269ec082b6f6b1315904a273c978c9fb25d2b57e3a31df265"
 metafile = true
@@ -1035,6 +1085,11 @@ metafile = true
 [[files]]
 file = "mods/copycats-3-0-11-mc-1-21-1-neoforge.pw.toml"
 hash = "df9f4148db820012d4b135db1ae5e8233c97655b70086ce187d8ef439f6b49f4"
+metafile = true
+
+[[files]]
+file = "mods/courier-owls.pw.toml"
+hash = "b2e38b68324ea8a0a056d7f1d8edfa06e8a142bc5c64cc46a4a1096dea23d1a8"
 metafile = true
 
 [[files]]
@@ -1080,6 +1135,11 @@ metafile = true
 [[files]]
 file = "mods/create-shufflefilter-2-2-0-neo.pw.toml"
 hash = "873bcb2258c8436ae39f6456e31463fc95599d5990e777f385bcc4eb6148fdd6"
+metafile = true
+
+[[files]]
+file = "mods/create-winery.pw.toml"
+hash = "cd6a52bd70e5abe5f018d664dbfa8a301b60635cd6744029d50fe15437f48f8c"
 metafile = true
 
 [[files]]
@@ -1253,6 +1313,11 @@ hash = "d5ffb49e7b5d83bdb6bda67b2a8d704fc0b2aa8b81fa315dd8cace8f2c047d93"
 metafile = true
 
 [[files]]
+file = "mods/fast-paintings.pw.toml"
+hash = "300ded2bc30f4ea5c2c0c701b4890711116890c9677b7a36435da2c14ee9b3f9"
+metafile = true
+
+[[files]]
 file = "mods/ferritecore-7-0-3-neoforge.pw.toml"
 hash = "7d92efa1c6cc55bab650bc48af7fc2af75fa7f0b1f329ec8ba01bff22dc3d5b4"
 metafile = true
@@ -1278,12 +1343,27 @@ hash = "40c2c5ce4da79d674ee851dd835ac32e5162017053b9748dd79e683d1fd11314"
 metafile = true
 
 [[files]]
+file = "mods/goated.pw.toml"
+hash = "9d55d38cf898e76604c60b5f681edc6c0ecc62c48eab8971ffc6ecf873404dab"
+metafile = true
+
+[[files]]
 file = "mods/goblin-origin.jar"
 hash = "f69d1d499d15ab26191218bbfc1b8cdbcf712982e2a7127b76dcc68f0975cd89"
 
 [[files]]
 file = "mods/golem-overhaul.pw.toml"
 hash = "1dd77e06dcd06a82bd5e635e0a10ff6fbcefd607fbda7cca542316c4f4c4ab74"
+metafile = true
+
+[[files]]
+file = "mods/haunted-harvest.pw.toml"
+hash = "3fb5934cbe011161b02e2d04d373834ebfff126d76f746f1e72b3db93049f840"
+metafile = true
+
+[[files]]
+file = "mods/heraldics.pw.toml"
+hash = "4d67cc4717eb3d323799fb9eadb7c2e197403f9b39a67007a5a27726e1a261a0"
 metafile = true
 
 [[files]]
@@ -1299,6 +1379,11 @@ metafile = true
 [[files]]
 file = "mods/immediatelyfast-neoforge-1-6-16-1-21-1.pw.toml"
 hash = "f7d33184e47795de38b04d9df41db1ab367e924e20ffce3477e0c6f74075e714"
+metafile = true
+
+[[files]]
+file = "mods/immersive-ui.pw.toml"
+hash = "4a5e7ba2003a7c5df99905c4952c43e011f7b29a7fad9e20457a76a72e92fde2"
 metafile = true
 
 [[files]]
@@ -1322,6 +1407,11 @@ hash = "b0ff449f0927159485e087c57f33c0b237e58553a9c79a5fe15e4ece942d14e1"
 metafile = true
 
 [[files]]
+file = "mods/just-enough-effect-descriptions-jeed.pw.toml"
+hash = "e869a63e93994ff0254ab63c7e5c14a713a0249fb06ed7c0ad35824ec31c8efc"
+metafile = true
+
+[[files]]
 file = "mods/just-zoom.pw.toml"
 hash = "4c64dc39ebe1d44d39b5876848695d3f8d4670be71019509bf74905309ac2791"
 metafile = true
@@ -1342,6 +1432,11 @@ hash = "de69b0276bc74dfd36e19ea941766c1857f4dfa93680cae74441a913ef166e68"
 metafile = true
 
 [[files]]
+file = "mods/labels.pw.toml"
+hash = "457684159486fddf4466a106290ebe2c4a3d32023535312a25f09bfa7f9a8994"
+metafile = true
+
+[[files]]
 file = "mods/lambdynamiclights-4-8-12-1-21-1.pw.toml"
 hash = "0f2660e33a101fa44e66e72a0fd0c5ff51a1a8970239bafae9aa9d39eb557a4a"
 metafile = true
@@ -1357,8 +1452,18 @@ hash = "24489836e9117666b29e69f48cf9bedb66372ed2c6f0faf7900a42592fa17415"
 metafile = true
 
 [[files]]
+file = "mods/mmmmmmmmmmmm.pw.toml"
+hash = "616a78e83977651454abca863e6ec9766ea4ce8d559269cd4a7d9aa8bf0223aa"
+metafile = true
+
+[[files]]
 file = "mods/modefite-item-definition-backport.pw.toml"
 hash = "d5e22fe1cacf92f856df16785fd07587ec709b238aca42c91405ff91aa0bed6d"
+metafile = true
+
+[[files]]
+file = "mods/modelfix.pw.toml"
+hash = "6f0dcbcffd4400c6cef07f1eeb48cdc25bac0fa01270936feab4c549aff4738e"
 metafile = true
 
 [[files]]
@@ -1384,6 +1489,11 @@ metafile = true
 [[files]]
 file = "mods/mousetweaks-neoforge-mc1-21-2-26-1.pw.toml"
 hash = "f1284c9c25a2c5576ca99106729399eaa7a90f1fe794b6911753cc188010af37"
+metafile = true
+
+[[files]]
+file = "mods/moyai.pw.toml"
+hash = "e76ed7e8149645b2ea11da5a2d97a3be2f2c2d5acc4b7405c48adb5b574f4aeb"
 metafile = true
 
 [[files]]
@@ -1423,6 +1533,11 @@ metafile = true
 [[files]]
 file = "mods/nofun-dnt-1-1.pw.toml"
 hash = "e8726e2226d79fb63811960984783d33e704249ef81d0b09dbe11490e402602e"
+metafile = true
+
+[[files]]
+file = "mods/not-enough-glyphs.pw.toml"
+hash = "f10d0014dc1418e1e2a8766ea65d9ffb21b1f9ab9873db82610b543371ebb03b"
 metafile = true
 
 [[files]]
@@ -1506,8 +1621,18 @@ hash = "b3ed49355ebdaebfecc279916f873901b57ee9f10e8b7a50c3a46d41ce28df96"
 metafile = true
 
 [[files]]
+file = "mods/sablecompat.pw.toml"
+hash = "b9ceb0fa4707ced2e0467f334ce8b6cb2fd60c729b47aee065e2bb0d5b905189"
+metafile = true
+
+[[files]]
 file = "mods/searchables-neoforge-1-21-1-1-0-2.pw.toml"
 hash = "6697cfc17787b0272e76ede7c197229b394c7c72f23eff1b197538bf0a59d537"
+metafile = true
+
+[[files]]
+file = "mods/shatterbyte-lib.pw.toml"
+hash = "3a181c58191972f82c8d5b4f364d206da330acccc0fc4d3a4706d791e3cff7b1"
 metafile = true
 
 [[files]]
@@ -1528,6 +1653,16 @@ metafile = true
 [[files]]
 file = "mods/sootychimneys-neoforge-1-3-5.pw.toml"
 hash = "7d7999ea0180ececbf8b3d86fa57f47bc7b31489f461d1e9eb78d16388fd2d46"
+metafile = true
+
+[[files]]
+file = "mods/starbunclemania.pw.toml"
+hash = "ab2c89f6522d1d30ccec20d200e9a19418979edd8b19efa24b31f0464959e47b"
+metafile = true
+
+[[files]]
+file = "mods/stone-zone.pw.toml"
+hash = "33a96471dc112e444ca36799108db230419293dfe5096e113d4a9afab3052cdd"
 metafile = true
 
 [[files]]
@@ -1576,8 +1711,13 @@ hash = "131d74f381a9f3b90e68b2b84dbdb172558b085e9b5e9db9adf240e227b19ad3"
 metafile = true
 
 [[files]]
-file = "mods/vista-1-21-1-7-2-1-neoforge.pw.toml"
-hash = "b9146de4dfc7942730c43b6ab347c3806df05677c7d7eb35383e065b813a48fd"
+file = "mods/vista-aero.pw.toml"
+hash = "9a30861669ad5581b39337858e85aa0ed7ebd8129eeee7dbd78c9186d9a6a39d"
+metafile = true
+
+[[files]]
+file = "mods/vista.pw.toml"
+hash = "a2eb4b06bb804c4650c553af6b01c4d815b724706ddbbba97b13e18629fd9963"
 metafile = true
 
 [[files]]
@@ -1593,6 +1733,16 @@ metafile = true
 [[files]]
 file = "mods/wilder-flowers.pw.toml"
 hash = "f890a0835f21735c68bed0372cd1310c6dba6900076fd7033d4c0968ca1e356d"
+metafile = true
+
+[[files]]
+file = "mods/windswept-integration.pw.toml"
+hash = "841571ba57f043ddaff87fa34141a2ad9d255d2120335582cf76440ea58c0728"
+metafile = true
+
+[[files]]
+file = "mods/windswept.pw.toml"
+hash = "e6add5c438aaf45243f804e0696307b24a185e159da32a1ba4f3865c0de8b6c2"
 metafile = true
 
 [[files]]

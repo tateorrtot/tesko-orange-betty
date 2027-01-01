@@ -1,0 +1,13 @@
+name = "Vista"
+filename = "vista-1.21.1-7.2.2-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a80504c59929f602fb8d7e1f24ad74a5944bde6b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10802236
+project-id = 1368607

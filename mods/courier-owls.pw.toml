@@ -1,0 +1,13 @@
+name = "Courier Owls"
+filename = "courier_owls-1.21.1-1.0.10-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d314eb2d33a45555c2003b22b6fde4138f86be63"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9502678
+project-id = 1675546
