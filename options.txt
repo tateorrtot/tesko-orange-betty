@@ -177,7 +177,7 @@ key_artifacts.key.scarf_of_invisibility.toggle:key.keyboard.unknown
 key_artifacts.key.universal_attractor.toggle:key.keyboard.unknown
 key_key.push_to_talk:key.keyboard.unknown
 key_key.whisper:key.keyboard.unknown
-key_key.mute_microphone:key.keyboard.m
+key_key.mute_microphone:key.keyboard.semicolon
 key_key.disable_voice_chat:key.keyboard.n
 key_key.hide_icons:key.keyboard.apostrophe
 key_key.voice_chat:key.keyboard.v
@@ -298,3 +298,5 @@ modelPart_right_pants_leg:true
 modelPart_hat:true
 musicToast:"never"
 musicFrequency:"DEFAULT"
+key_gui.xaero_open_map:key.keyboard.m
+key_gui.xaero_open_settings:key.keyboard.unknown

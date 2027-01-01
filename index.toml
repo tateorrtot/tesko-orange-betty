@@ -43,7 +43,7 @@ hash = "0510d990fdac82c113adff0055c3a3a5bb318a1a0d70d637dbbbe2f955261600"
 
 [[files]]
 file = "config/aileron.json"
-hash = "df5ae243f289a2ad1321c288d88a7bdbe85371983ae9daf5fdad4571cc42bb4c"
+hash = "28d949f6921d7a8f1576efece7f92cd1216972c7483f53c29779dca1bf1687c8"
 
 [[files]]
 file = "config/airhop-server.toml"
@@ -68,7 +68,7 @@ hash = "548ea26c86239f7dacf72f935698154c269a5af413c34f75839a8f218accb918"
 
 [[files]]
 file = "config/amendments-common.toml"
-hash = "ee798a882e55fb0221c6889d325b4f94865d80be3c7c394e2de946d4c09224e2"
+hash = "3955d6b2e354efb845a8d4045f2c9e0607fc3f374ae369764ba5503279461f5d"
 
 [[files]]
 file = "config/appleskin-client.toml"
@@ -686,7 +686,7 @@ hash = "6e701bc535f78dae2f5d9dc743f18206d886586011ae7c9e1b26947950abb696"
 
 [[files]]
 file = "config/neoorigins/client.toml"
-hash = "df5c735b2b85d2338cd1e5cd54626b26454548503d9a5df434c27894b4154256"
+hash = "5df021979e7e346c46fac62520dff500c70784ae1a256541774c5298569da631"
 
 [[files]]
 file = "config/neoorigins/content.toml"
@@ -1566,6 +1566,11 @@ hash = "2f5f39f72f637073b6defb3ce985a5c3a95a2070c66898d346619003cb5a94af"
 metafile = true
 
 [[files]]
+file = "mods/xaeros-world-map.pw.toml"
+hash = "3a8e91aecdb602039ba1f7445bbf6b64cc5a46344339a3ffaf3b2e3eb2f5bcbc"
+metafile = true
+
+[[files]]
 file = "mods/yacl.pw.toml"
 hash = "539f362e9e192cf3b2813e0dfdfc51a5e6814129c6e82a9733842529beea6242"
 metafile = true
@@ -1697,7 +1702,7 @@ hash = "3325e6465c501f7f814d615e9144f5b81dabafe1cef55d89b71f1191bffc0df1"
 
 [[files]]
 file = "options.txt"
-hash = "2bd3a710b0c91b7e50e6bc4884073e35d87cc357e61455e9edaf7f1b8fcac3b5"
+hash = "7c07758690800159cb597eaa98168cb446b727e30f709f50e73ed1cd0153906e"
 preserve = true
 
 [[files]]
