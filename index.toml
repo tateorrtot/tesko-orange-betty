@@ -928,6 +928,11 @@ hash = "1d2b90d52fbf37ff8bedb62a0695a0296812b394a166b3e662b66f4963fc0aa0"
 metafile = true
 
 [[files]]
+file = "mods/asphodel-api.pw.toml"
+hash = "0bbf9e6368be73cdcd9a3d6ff1f9039e90cd224ce8223a94cb8f08dd7ec82649"
+metafile = true
+
+[[files]]
 file = "mods/atmospheric-1-21-1-7-1-1.pw.toml"
 hash = "9ce40e1454869887b2810252b220eb3a17e8cc629c479c60c5606b264c7e65b5"
 metafile = true
@@ -1347,6 +1352,11 @@ hash = "24489836e9117666b29e69f48cf9bedb66372ed2c6f0faf7900a42592fa17415"
 metafile = true
 
 [[files]]
+file = "mods/modefite-item-definition-backport.pw.toml"
+hash = "d5e22fe1cacf92f856df16785fd07587ec709b238aca42c91405ff91aa0bed6d"
+metafile = true
+
+[[files]]
 file = "mods/modernfix-neoforge-5-29-2-mc1-21-1.pw.toml"
 hash = "594fce86eba38ec46b4708b4f0bb8625cc45f1f4c5bbe3674502edbc9c1aac3b"
 metafile = true
@@ -1563,6 +1573,11 @@ metafile = true
 [[files]]
 file = "mods/voicemessages-neoforge-1-0-14-1-21-1.pw.toml"
 hash = "c8aa59cdc7f68bce9bf1cd569b70ef75f2c7d0fc82d5b0a164c0faa81cb2ce89"
+metafile = true
+
+[[files]]
+file = "mods/wilder-flowers.pw.toml"
+hash = "f890a0835f21735c68bed0372cd1310c6dba6900076fd7033d4c0968ca1e356d"
 metafile = true
 
 [[files]]
