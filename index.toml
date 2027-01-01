@@ -1679,6 +1679,11 @@ hash = "cad52683bdd5e67c7ec8583e3a47861d40ce3130051e9074599d16edc7e3982b"
 metafile = true
 
 [[files]]
+file = "mods/polymorph.pw.toml"
+hash = "d935e4ce118d15c88b10809df85e801f0e9577855f870f3c28e5a0bd5e7fecf6"
+metafile = true
+
+[[files]]
 file = "mods/potion-stacks.pw.toml"
 hash = "c6a7aed316916b0e830ec7fcdae79a947374c4d43c6b360dea45402a0a0722e2"
 metafile = true
