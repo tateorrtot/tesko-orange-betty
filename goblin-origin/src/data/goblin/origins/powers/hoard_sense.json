@@ -21,6 +21,5 @@
       "type": "neoorigins:execute_command",
       "command": "tag @s remove goblin_hoarder"
     }
-  ],
-  "cooldown_icon": "minecraft:gold_nugget"
+  ]
 }

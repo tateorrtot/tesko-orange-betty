@@ -34,7 +34,7 @@ discrete_mouse_scroll:false
 invertYMouse:false
 realmsNotifications:true
 showSubtitles:false
-directionalAudio:false
+directionalAudio:true
 touchscreen:false
 bobView:true
 toggleCrouch:false

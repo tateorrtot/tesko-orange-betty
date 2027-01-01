@@ -59,7 +59,7 @@ hash = "1db06a7269e309d8dca59bfaa7046a9ef556ff2c68dfd311aea7ec8f62bcd2b9"
 
 [[files]]
 file = "config/ambientsounds-client.json"
-hash = "be0b6e162c2e51ff50a76da953644967413a8a2565b3d021bdde19b8c8409eb8"
+hash = "628f2aa590a21c26c6b68c2fd0fdacc94e28661288ef8afa5344d8bf3f922c39"
 preserve = true
 
 [[files]]
@@ -726,7 +726,7 @@ hash = "55affffe67e84dfe11e590769e235aee999b77f9484a3adf7ee8247a9f3d35ba"
 
 [[files]]
 file = "config/quark-common.toml"
-hash = "c095d20cc364fa9ca6efbe1824e80bdf461189d9f9339648c7a333b5e0cab19c"
+hash = "498f35d02f4c6613aec968839e7c2d2d4d679f6f5b3d925d15529083f571d6de"
 
 [[files]]
 file = "config/repurposed_structures-neoforge/modded_loot.toml"
@@ -1274,7 +1274,7 @@ metafile = true
 
 [[files]]
 file = "mods/goblin-origin.jar"
-hash = "1a79ee4a1d82cb49888f72ba63a2517dea4c273f04973be487753843d2bda655"
+hash = "f69d1d499d15ab26191218bbfc1b8cdbcf712982e2a7127b76dcc68f0975cd89"
 
 [[files]]
 file = "mods/golem-overhaul.pw.toml"
@@ -1712,7 +1712,7 @@ hash = "3325e6465c501f7f814d615e9144f5b81dabafe1cef55d89b71f1191bffc0df1"
 
 [[files]]
 file = "options.txt"
-hash = "7c07758690800159cb597eaa98168cb446b727e30f709f50e73ed1cd0153906e"
+hash = "08843f30d0b018d32dcfa7b218820f00ee8fa755d4efacd81f55f375ddc3b184"
 preserve = true
 
 [[files]]
