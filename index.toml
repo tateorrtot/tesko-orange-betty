@@ -336,6 +336,10 @@ file = "config/creativecore.json"
 hash = "5f08d0878d7f89c6b4c947a49dce368d7738255d44fecf9aad59ec6ae8a4fcef"
 
 [[files]]
+file = "config/crittersandcompanions-common.json5"
+hash = "10ae4ec932f8e360d7ef74a16b2ba5eb10c811b2e86ae4da9c932b08064bc5a9"
+
+[[files]]
 file = "config/curios-client.toml"
 hash = "8af475d222d452c40b548db89c8956f3e4d1e2aaf729464e3065f029936b3e0d"
 
@@ -658,7 +662,7 @@ hash = "3d626a28c780c6ff977a43d195335c066d48f4c1e4052a51c6339f86e5975791"
 
 [[files]]
 file = "config/naturalist-server.toml"
-hash = "4d7e1661fafdc433a326b5c9efe1413695033da325d46c9193a4d25717f48dfb"
+hash = "22b85a4eb2ff3660020b63c76d26ebd36e6bee5c3e5d763ed8ed41521fbbbdf4"
 
 [[files]]
 file = "config/neapolitan-common.toml"
@@ -1109,6 +1113,16 @@ hash = "5baa17d95dc11d595d961070cd9d981872b838f5bb798a1a379d2d25595b9b73"
 metafile = true
 
 [[files]]
+file = "mods/creeper-overhaul.pw.toml"
+hash = "cd4c4ec6ef26d2b61e0cb0bdd398e8d528b88ebf739fc0898bc8cb2f7a88debb"
+metafile = true
+
+[[files]]
+file = "mods/critters-and-companions.pw.toml"
+hash = "6510577a3f287e952ca1c3fde030cfbb8aac0dbfe0feaa24c6ef9b163fca8472"
+metafile = true
+
+[[files]]
 file = "mods/curios-neoforge-9-6-1-1-21-1.pw.toml"
 hash = "33b246cb0ac9938ecda9f79be148c1dde9277040cef0c7413fe229f12ee11403"
 metafile = true
@@ -1161,6 +1175,11 @@ metafile = true
 [[files]]
 file = "mods/enchdesc-neoforge-1-21-1-21-1-11.pw.toml"
 hash = "a840a52086a98659c46944a3e1a19b3a904a1a01b7852f54825e23c4d6256a8a"
+metafile = true
+
+[[files]]
+file = "mods/enderman-overhaul.pw.toml"
+hash = "1045ba1bb46eb77e2fea9be04268c2c73c161b94f3bceddbd4c3dbff1c0bf555"
 metafile = true
 
 [[files]]
@@ -1244,8 +1263,18 @@ hash = "98f4dfe9b71504d7375a890481a30a2cf61fff4afc9cc974d9aaf7ca26cd82a7"
 metafile = true
 
 [[files]]
+file = "mods/ghost.pw.toml"
+hash = "40c2c5ce4da79d674ee851dd835ac32e5162017053b9748dd79e683d1fd11314"
+metafile = true
+
+[[files]]
 file = "mods/goblin-origin.jar"
 hash = "1a79ee4a1d82cb49888f72ba63a2517dea4c273f04973be487753843d2bda655"
+
+[[files]]
+file = "mods/golem-overhaul.pw.toml"
+hash = "1dd77e06dcd06a82bd5e635e0a10ff6fbcefd607fbda7cca542316c4f4c4ab74"
+metafile = true
 
 [[files]]
 file = "mods/horseman-neoforge-1-21-1-1-5-15.pw.toml"
@@ -1362,6 +1391,11 @@ file = "mods/neoorigins_classic_gui-1.2.0-1.21.1.jar"
 hash = "a40d4b99299c17da46817dacd9383e486cad6c468313dda4bbb11bcdf1ff8e30"
 
 [[files]]
+file = "mods/nightlights.pw.toml"
+hash = "9b56c2c17c00dd51fffcbc5e5a59d2c325ed656e768365ae1a36f7692ffcd01e"
+metafile = true
+
+[[files]]
 file = "mods/nochatreports-neoforge-1-21-1-v2-9-1.pw.toml"
 hash = "df77e880b74509c47a5d12b8767d811bf4976b9b0743db7242e6ab58436c2d94"
 metafile = true
@@ -1424,6 +1458,21 @@ metafile = true
 [[files]]
 file = "mods/repurposed-structures-farmers-delight-compat-v7.pw.toml"
 hash = "45e98eac37020a0057f156c85d02cba8ec4480c9d1cca4d5a5b7444933273ca2"
+metafile = true
+
+[[files]]
+file = "mods/resourceful-config.pw.toml"
+hash = "27721caca5a03b743bf25888e1d984142948069dace31453f103f94f7f24d2ce"
+metafile = true
+
+[[files]]
+file = "mods/resourceful-lib.pw.toml"
+hash = "c0b066684294c33972d562e0cb08ea17b2d31bcf86cd1d6c63b8e968f0eac7a2"
+metafile = true
+
+[[files]]
+file = "mods/ribbits.pw.toml"
+hash = "6a598c073aabc968d8ee736141d238c517e13662f3de0feb81796cb9c0d6f4f0"
 metafile = true
 
 [[files]]
@@ -1514,6 +1563,11 @@ metafile = true
 [[files]]
 file = "mods/woodworks-1-21-1-4-1-1.pw.toml"
 hash = "2f5f39f72f637073b6defb3ce985a5c3a95a2070c66898d346619003cb5a94af"
+metafile = true
+
+[[files]]
+file = "mods/yacl.pw.toml"
+hash = "539f362e9e192cf3b2813e0dfdfc51a5e6814129c6e82a9733842529beea6242"
 metafile = true
 
 [[files]]
