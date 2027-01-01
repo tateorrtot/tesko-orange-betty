@@ -686,7 +686,7 @@ hash = "6e701bc535f78dae2f5d9dc743f18206d886586011ae7c9e1b26947950abb696"
 
 [[files]]
 file = "config/neoorigins/client.toml"
-hash = "5df021979e7e346c46fac62520dff500c70784ae1a256541774c5298569da631"
+hash = "df5c735b2b85d2338cd1e5cd54626b26454548503d9a5df434c27894b4154256"
 
 [[files]]
 file = "config/neoorigins/content.toml"
@@ -1697,12 +1697,17 @@ hash = "3325e6465c501f7f814d615e9144f5b81dabafe1cef55d89b71f1191bffc0df1"
 
 [[files]]
 file = "options.txt"
-hash = "f9447359dadc8053d6a67a2dcc90d9a204828b81000565ef89f004f79849b67d"
+hash = "2bd3a710b0c91b7e50e6bc4884073e35d87cc357e61455e9edaf7f1b8fcac3b5"
 preserve = true
 
 [[files]]
 file = "resourcepacks/better-leaves-9-6.pw.toml"
 hash = "cfdb9c81b008d69b110ae5af344eb724db49c9055caa908667150bc90356d023"
+metafile = true
+
+[[files]]
+file = "resourcepacks/create-touch-ups.pw.toml"
+hash = "958c79fb205250cc764670083030ae928470c6bfd92ba5c9d47ca7981cd35a14"
 metafile = true
 
 [[files]]

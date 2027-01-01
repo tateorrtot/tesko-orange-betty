@@ -74,7 +74,7 @@
 	#persistent slot: full-bright while idle, cooldown sweep while
 	#recharging, bright/dim for toggles.
 	#Allowed Values: COOLDOWNS_AND_TOGGLES, ALL_ACTIVE_ABILITIES
-	hud_ability_display = "COOLDOWNS_AND_TOGGLES"
+	hud_ability_display = "ALL_ACTIVE_ABILITIES"
 	#Force every icon-bearing ability to stay on the HUD cluster even
 	#while off cooldown (as if each power declared
 	#"always_show_icon": true). Default false: idle cooldown icons
