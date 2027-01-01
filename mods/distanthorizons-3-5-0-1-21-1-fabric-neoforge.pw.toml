@@ -11,8 +11,3 @@ hash = "0d939a77f8431c2c609617633b13c7fd9bc407c2a1c5fd73b8362e55c64705544e7bd2d0
 [update.modrinth]
 mod-id = "uCdwusMi"
 version = "tEprc6zx"
-
-[option]
-optional = true
-default = false
-description = "Renders terrain far past your normal view distance. Heavy on weaker PCs, so it is off unless you tick it."
