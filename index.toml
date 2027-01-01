@@ -1268,6 +1268,11 @@ hash = "98f4dfe9b71504d7375a890481a30a2cf61fff4afc9cc974d9aaf7ca26cd82a7"
 metafile = true
 
 [[files]]
+file = "mods/geophilic.pw.toml"
+hash = "a25c9bea00a19293f8b2c5958dea71e60fbe6db7800693862c3e8f624750f4b6"
+metafile = true
+
+[[files]]
 file = "mods/ghost.pw.toml"
 hash = "40c2c5ce4da79d674ee851dd835ac32e5162017053b9748dd79e683d1fd11314"
 metafile = true
