@@ -1,6 +1,6 @@
 name = "ComplementaryReimagined_r5.10.1"
 filename = "ComplementaryReimagined_r5.10.1.zip"
-side = "both"
+side = "client"
 
 [download]
 url = "https://cdn.modrinth.com/data/HVnmMxH1/versions/fokAwHpM/ComplementaryReimagined_r5.10.1.zip"

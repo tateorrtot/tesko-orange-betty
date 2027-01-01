@@ -1707,7 +1707,7 @@ preserve = true
 
 [[files]]
 file = "resourcepacks/better-leaves-9-6.pw.toml"
-hash = "cfdb9c81b008d69b110ae5af344eb724db49c9055caa908667150bc90356d023"
+hash = "7fc7ca21482e8851b6d11d16c1a52d149f2f3f45e77ee0bf63d4636b93698554"
 metafile = true
 
 [[files]]
@@ -1717,15 +1717,15 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/fancy-crops-v1-3.pw.toml"
-hash = "1fb81e97a47bd326c1bf8dc908d661aee403e50fc91c98d2ddd0f99f3c3105f1"
+hash = "8f66384c6977f70520e731405aaddc6e9dc0790194f1f1a714b2d603c5cbeb2b"
 metafile = true
 
 [[files]]
 file = "resourcepacks/simple-grass-flowers-v2-0-0.pw.toml"
-hash = "5eef178300460613c2910feb64355aef75bb863eda7bfef273f1078ce78bd3d9"
+hash = "c94e1477bd2f6bd4bbd13d9cddf96e8e57fb8970ba7f74d0f98d2c7631f71648"
 metafile = true
 
 [[files]]
 file = "shaderpacks/complementaryreimagined-r5-10-1.pw.toml"
-hash = "9f010615263b0da9ccff8f2c9d160b3cc8da242c1b83bf041abe48886e7be8a9"
+hash = "b78df61b32927c5768cbdf67c79ab92d3cfa4213e0914be19cb0c442d536fb58"
 metafile = true

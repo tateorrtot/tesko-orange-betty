@@ -1,6 +1,6 @@
 name = "Fancy Crops v1.3"
 filename = "Fancy Crops v1.3.zip"
-side = "both"
+side = "client"
 
 [download]
 url = "https://cdn.modrinth.com/data/UGEVQ6t9/versions/ZJEBZjg6/Fancy%20Crops%20v1.3.zip"
