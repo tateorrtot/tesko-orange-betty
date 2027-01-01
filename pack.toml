@@ -1,12 +1,12 @@
 name = "tesko-orange-betty"
 author = "tateorrtot"
-version = "1.0.2"
+version = "1.0.3"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "e2e2818b3182ebb35d4552320c2951409830ad7c554547296f7325717d10f2bc"
+hash = "b1cdf37d6f7799147ce224f56ed581c57a2c9d215dcdd668aae25d119282ad9c"
 
 [versions]
 minecraft = "1.21.1"
