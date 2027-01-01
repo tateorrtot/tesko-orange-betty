@@ -59,8 +59,7 @@ hash = "1db06a7269e309d8dca59bfaa7046a9ef556ff2c68dfd311aea7ec8f62bcd2b9"
 
 [[files]]
 file = "config/ambientsounds-client.json"
-hash = "be0b6e162c2e51ff50a76da953644967413a8a2565b3d021bdde19b8c8409eb8"
-preserve = true
+hash = "628f2aa590a21c26c6b68c2fd0fdacc94e28661288ef8afa5344d8bf3f922c39"
 
 [[files]]
 file = "config/amendments-client.toml"
@@ -1130,7 +1129,7 @@ metafile = true
 
 [[files]]
 file = "mods/distanthorizons-3-5-0-1-21-1-fabric-neoforge.pw.toml"
-hash = "618745f17edcf0127f78ead615234bbf49e23dfaf603931a0d7cf761626c2a4a"
+hash = "537311dd4118cadef74dbb9dd96cf7a23232451f407454729c87b9fce1d2e6cf"
 metafile = true
 
 [[files]]
