@@ -300,3 +300,4 @@ musicToast:"never"
 musicFrequency:"DEFAULT"
 key_gui.xaero_open_map:key.keyboard.m
 key_gui.xaero_open_settings:key.keyboard.unknown
+key_key.sable_player_ragdoll.ragdoll:key.keyboard.grave.accent

@@ -1501,6 +1501,11 @@ hash = "7a37def2ca4143f750a3ceb54c67b28b9855b31b15dd9dfc10122bab7382c22e"
 metafile = true
 
 [[files]]
+file = "mods/sable-ragdolls.pw.toml"
+hash = "b3ed49355ebdaebfecc279916f873901b57ee9f10e8b7a50c3a46d41ce28df96"
+metafile = true
+
+[[files]]
 file = "mods/searchables-neoforge-1-21-1-1-0-2.pw.toml"
 hash = "6697cfc17787b0272e76ede7c197229b394c7c72f23eff1b197538bf0a59d537"
 metafile = true
@@ -1737,7 +1742,7 @@ hash = "3325e6465c501f7f814d615e9144f5b81dabafe1cef55d89b71f1191bffc0df1"
 
 [[files]]
 file = "options.txt"
-hash = "43b5757ffda7df858e0d1d4b74ffa91087e69bfc96cf384571b23d7fde81e362"
+hash = "853950089cdf267a4e696ad7eb32424c8b202f1c3b94f26528ab62a51f2e2f20"
 preserve = true
 
 [[files]]
