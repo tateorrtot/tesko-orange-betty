@@ -1,0 +1,6 @@
+{
+  "pack": {
+    "pack_format": 48,
+    "description": "Randomium ore generates only in the End (turns off its Overworld ore placement)"
+  }
+}
