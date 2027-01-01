@@ -41,7 +41,7 @@
 		kangaroo_removed = false
 		komodo_dragon_removed = false
 		lion_removed = false
-		lizard_removed = false
+		lizard_removed = true
 		mammoth_removed = false
 		meerkat_removed = false
 		mole_removed = false

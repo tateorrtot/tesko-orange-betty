@@ -662,7 +662,7 @@ hash = "3d626a28c780c6ff977a43d195335c066d48f4c1e4052a51c6339f86e5975791"
 
 [[files]]
 file = "config/naturalist-server.toml"
-hash = "22b85a4eb2ff3660020b63c76d26ebd36e6bee5c3e5d763ed8ed41521fbbbdf4"
+hash = "422479b43e25926ebb2e13a673c7801d59a65eaec441da89dcbde4bc4b4588a0"
 
 [[files]]
 file = "config/neapolitan-common.toml"
@@ -1110,6 +1110,11 @@ metafile = true
 [[files]]
 file = "mods/creativecore-neoforge-v2-13-59-mc1-21-1.pw.toml"
 hash = "5baa17d95dc11d595d961070cd9d981872b838f5bb798a1a379d2d25595b9b73"
+metafile = true
+
+[[files]]
+file = "mods/creatures-and-beasts-continued.pw.toml"
+hash = "d15a437b9cc52ef8ea99ef09b0e75f6fd8cce328833d1445146d7aa6c3e5c15a"
 metafile = true
 
 [[files]]
