@@ -58,6 +58,10 @@ file = "config/allurement-common.toml"
 hash = "1db06a7269e309d8dca59bfaa7046a9ef556ff2c68dfd311aea7ec8f62bcd2b9"
 
 [[files]]
+file = "config/almostunified/unification/materials.json"
+hash = "2d68e63a8a2e42cc3729a0e64d5162de182ad0eafabd2c558a97c697da3460ae"
+
+[[files]]
 file = "config/ambientsounds-client.json"
 hash = "628f2aa590a21c26c6b68c2fd0fdacc94e28661288ef8afa5344d8bf3f922c39"
 
@@ -721,7 +725,7 @@ hash = "55affffe67e84dfe11e590769e235aee999b77f9484a3adf7ee8247a9f3d35ba"
 
 [[files]]
 file = "config/quark-common.toml"
-hash = "5f88d8cf5ef5203333e2cd234bd28a3d507185cde597e460c35ec07716a1d3ce"
+hash = "27d6d9801232310e1bc5fc6f33954192d1a0b7c6cf0e09e6a07c2b31e7eef469"
 
 [[files]]
 file = "config/repurposed_structures-neoforge/modded_loot.toml"
@@ -781,8 +785,8 @@ file = "config/sootychimneys-common.toml"
 hash = "869a0eca9d42df4a4d43c690f9f16c9220a44a8673a509919d8f1eb819c33706"
 
 [[files]]
-file = "config/sound_physics_remastered/soundphysics.properties"
-hash = "d1a2bd255d2d302dbfe47d64012c8b997f83e3c6b239dc36041a7a3fcc18cf69"
+file = "config/sound_physics_aeronautics/soundphysics.properties"
+hash = "5bf500b85fbcdded50f7f48b953fd052fd60d3bd4716ed046b2cb529ee050e37"
 preserve = true
 
 [[files]]
@@ -905,6 +909,11 @@ metafile = true
 [[files]]
 file = "mods/allurement-1-21-1-5-0-2.pw.toml"
 hash = "1ddcfa08ffdd8b489e57590803f966271cf2279a12a1f8c764bd47d13cb4a3bd"
+metafile = true
+
+[[files]]
+file = "mods/almostunified.pw.toml"
+hash = "3fd61ad58b5caa764fdfa5e6cbfbbd03d121b508dbc6158d36115cd77777e673"
 metafile = true
 
 [[files]]
@@ -1661,6 +1670,11 @@ hash = "cad52683bdd5e67c7ec8583e3a47861d40ce3130051e9074599d16edc7e3982b"
 metafile = true
 
 [[files]]
+file = "mods/potion-stacks.pw.toml"
+hash = "c6a7aed316916b0e830ec7fcdae79a947374c4d43c6b360dea45402a0a0722e2"
+metafile = true
+
+[[files]]
 file = "mods/prickle-neoforge-1-21-1-21-1-11.pw.toml"
 hash = "274c1c5c65330aedfb70c1c8ba844c8e47d593e17b23bd1b9f4fb9a6a6813d89"
 metafile = true
@@ -1761,8 +1775,13 @@ hash = "7d7999ea0180ececbf8b3d86fa57f47bc7b31489f461d1e9eb78d16388fd2d46"
 metafile = true
 
 [[files]]
-file = "mods/sound-physics-remastered.pw.toml"
-hash = "80335521d4200bbbb0506da57e75e77811f55d39c6e23a0f53e7f6ca03e814e7"
+file = "mods/sound-physics-aeronautics.pw.toml"
+hash = "518c9afef7d9c2f494be437cbcfe0747df5f220080855b16aadd87ae0dfa48a2"
+metafile = true
+
+[[files]]
+file = "mods/ssrd.pw.toml"
+hash = "167e5e7579e0df1665be0ede62504780672e73570e498b6675e7b476207aa8f6"
 metafile = true
 
 [[files]]
