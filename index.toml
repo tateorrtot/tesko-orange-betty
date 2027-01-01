@@ -1712,7 +1712,7 @@ hash = "3325e6465c501f7f814d615e9144f5b81dabafe1cef55d89b71f1191bffc0df1"
 
 [[files]]
 file = "options.txt"
-hash = "08843f30d0b018d32dcfa7b218820f00ee8fa755d4efacd81f55f375ddc3b184"
+hash = "250caa31700e782ff440e0bb27465bf1652bed59f6d087ae2cfaa26761184b19"
 preserve = true
 
 [[files]]

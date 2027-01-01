@@ -46,7 +46,7 @@ mouseSensitivity:0.5
 damageTiltStrength:1.0
 highContrast:false
 narratorHotkey:true
-resourcePacks:["vanilla","mod_resources","file/Create Touch-Ups v1.0.zip","file/Simple Grass Flowers v2.0.0.zip","file/Fancy Crops v1.3.zip","file/Better-Leaves-9.6.zip"]
+resourcePacks:["vanilla","mod_resources","file/Create Touch-Ups v1.0.zip","file/Simple Grass Flowers v2.0.0.zip","file/Fancy Crops v1.3.zip"]
 incompatibleResourcePacks:[]
 lang:en_us
 chatVisibility:0
