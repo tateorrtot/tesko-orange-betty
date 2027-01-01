@@ -134,6 +134,10 @@ file = "config/betterendisland-neoforge-1_21.toml"
 hash = "ffe069fd52a22a7967f4d012382dca670f585635cb721c2190f0595969b662af"
 
 [[files]]
+file = "config/betterf3.toml"
+hash = "2aca1e6cb07339446f147cfc23967718805c1d0dc4debfdff4df9d96f67086ea"
+
+[[files]]
 file = "config/betterfortresses-neoforge-1_21.toml"
 hash = "0bef433c8253f63704694528c33dc854f2b28da084d420a61c43fd62d6e5301b"
 
