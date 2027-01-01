@@ -1446,6 +1446,11 @@ hash = "4d67cc4717eb3d323799fb9eadb7c2e197403f9b39a67007a5a27726e1a261a0"
 metafile = true
 
 [[files]]
+file = "mods/hexalia.pw.toml"
+hash = "94146504ed2f8664f6aaf312dce2b1fa70e2d1a26213e832a94a7c359e0af8b5"
+metafile = true
+
+[[files]]
 file = "mods/horseman-neoforge-1-21-1-1-5-15.pw.toml"
 hash = "3712e8acc8605abc3faf50c1a9386bcbe2557cbc9a78852fdcc969208e334036"
 metafile = true
