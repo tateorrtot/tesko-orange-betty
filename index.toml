@@ -769,7 +769,7 @@ hash = "b627c4456e6fa0bc4b5f85e2f1cd949faedae3cb9afdaf2a5f52e6f3b6ae1f01"
 
 [[files]]
 file = "config/sodium-options.json"
-hash = "44478bef0973f1aa587c0493568a5cbc5426233b611f14bd2be489b5b862fa7f"
+hash = "5ecbd67e77f6e68ff97725739c74f7114ce8f2bc034b226eff29ada676057c78"
 preserve = true
 
 [[files]]
@@ -1536,6 +1536,11 @@ hash = "5b081313bbdac671470123a32c91dece30b0f61ff1f8bbc55b214d8f8302c074"
 metafile = true
 
 [[files]]
+file = "mods/terrablender.pw.toml"
+hash = "15962183bec2468058c70e87aa32e902a08489b0f86741088cdc9aa958ba4931"
+metafile = true
+
+[[files]]
 file = "mods/universalbonemeal-v21-1-0-1-21-1-neoforge.pw.toml"
 hash = "37ded71821cadbfb8b3d0a6aa499ef54fe656907ff523700f9e548bc5eded0bb"
 metafile = true
@@ -1598,6 +1603,11 @@ metafile = true
 [[files]]
 file = "mods/yacl.pw.toml"
 hash = "539f362e9e192cf3b2813e0dfdfc51a5e6814129c6e82a9733842529beea6242"
+metafile = true
+
+[[files]]
+file = "mods/yungs-cave-biomes.pw.toml"
+hash = "5a334201feff0fb2f76d486399f47d0ce5b5818c284fea895706c92bb2119470"
 metafile = true
 
 [[files]]
