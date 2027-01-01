@@ -1119,6 +1119,11 @@ hash = "f799a40c37de87dbb8fdb1c63a4bb5a3453f41f7a45cf8979401272c7eff2470"
 metafile = true
 
 [[files]]
+file = "mods/distraction-free-recipes.pw.toml"
+hash = "925c4770b4707327808b70b4dad5de1e3aff6a5ef7bdc8dec91d6c1456ef79bc"
+metafile = true
+
+[[files]]
 file = "mods/dmr.pw.toml"
 hash = "f0849fc220ab38735f36e04cfeb3bebed09df20194199bcb542cfbf93a240a6e"
 metafile = true
