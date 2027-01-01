@@ -59,7 +59,7 @@ hash = "1db06a7269e309d8dca59bfaa7046a9ef556ff2c68dfd311aea7ec8f62bcd2b9"
 
 [[files]]
 file = "config/ambientsounds-client.json"
-hash = "628f2aa590a21c26c6b68c2fd0fdacc94e28661288ef8afa5344d8bf3f922c39"
+hash = "be0b6e162c2e51ff50a76da953644967413a8a2565b3d021bdde19b8c8409eb8"
 preserve = true
 
 [[files]]
@@ -1708,7 +1708,7 @@ hash = "3325e6465c501f7f814d615e9144f5b81dabafe1cef55d89b71f1191bffc0df1"
 
 [[files]]
 file = "options.txt"
-hash = "250caa31700e782ff440e0bb27465bf1652bed59f6d087ae2cfaa26761184b19"
+hash = "43b5757ffda7df858e0d1d4b74ffa91087e69bfc96cf384571b23d7fde81e362"
 preserve = true
 
 [[files]]
