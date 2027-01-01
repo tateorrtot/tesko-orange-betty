@@ -781,6 +781,11 @@ file = "config/sootychimneys-common.toml"
 hash = "869a0eca9d42df4a4d43c690f9f16c9220a44a8673a509919d8f1eb819c33706"
 
 [[files]]
+file = "config/sound_physics_remastered/soundphysics.properties"
+hash = "d1a2bd255d2d302dbfe47d64012c8b997f83e3c6b239dc36041a7a3fcc18cf69"
+preserve = true
+
+[[files]]
 file = "config/supplementaries-client.toml"
 hash = "6cdc1e654ec009f8aee1d01d85792d3455981faac8df0d84c9dad4f8bc3d5a82"
 
@@ -944,12 +949,17 @@ metafile = true
 
 [[files]]
 file = "mods/ars-nouveau.pw.toml"
-hash = "9e488ed9c3c342d69f985178c7a88c7f91468d2d9c67b10a2b24263f3fab05a7"
+hash = "ae1b6453c7398ee704bb11888de157b612fb1d3e79eb1f18c9b6d79b7e48e0a9"
 metafile = true
 
 [[files]]
 file = "mods/ars-sable.pw.toml"
 hash = "2175c73b1d107c353dd3af6ade8faa75bec7a351d4363fe4086ef04ff9855b6c"
+metafile = true
+
+[[files]]
+file = "mods/ars-structurize.pw.toml"
+hash = "fcbc92ec9ef84d31aea4ff0798d15fb202b2f8e9bfa4358d9e76a25fa4e68ae2"
 metafile = true
 
 [[files]]
@@ -985,6 +995,11 @@ metafile = true
 [[files]]
 file = "mods/berry-good-1-21-1-8-0-2.pw.toml"
 hash = "7547eb6aa4da659ab73665ed576547e69c0b51644ae49820a6beaf0b35eef824"
+metafile = true
+
+[[files]]
+file = "mods/better-advancements.pw.toml"
+hash = "93c4acd165a291c6d1e69c27b05b2747afc926b38a414712263fbc95f42da323"
 metafile = true
 
 [[files]]
@@ -1045,6 +1060,11 @@ metafile = true
 [[files]]
 file = "mods/chat-heads-0-15-9-neoforge-1-21.pw.toml"
 hash = "004d74bf0fb25b619e2d6c925b90dc77afe35c01998480a2bb9a9be1dbab6bd9"
+metafile = true
+
+[[files]]
+file = "mods/chefs-delight.pw.toml"
+hash = "114dcc3cdc8283320c4a22a586cb9f826490fc2332e0d7b1b88b78043fda5634"
 metafile = true
 
 [[files]]
@@ -1303,6 +1323,11 @@ hash = "cbaccf0728c0bc71f65e18c7c3a08080840ac6734a5c0ca93b1a0d27ee3b0f1d"
 metafile = true
 
 [[files]]
+file = "mods/farmers-respite-unofficial-port.pw.toml"
+hash = "742a8e5e016d9f93549ce6b260d56ec30ef2b1270b35542530a3254e8e8d5f6e"
+metafile = true
+
+[[files]]
 file = "mods/farmersdelight-1-21-1-1-3-5.pw.toml"
 hash = "a731e53269c63f90b46ff75f0b328e907bcdc1a1a45b9c7a6ae58f11f065372a"
 metafile = true
@@ -1546,6 +1571,11 @@ hash = "9a9a32bac1a0a29a7b578a934659ddc32e8a587ab45f8b1bacb50b742bae0e28"
 metafile = true
 
 [[files]]
+file = "mods/particle-rain.pw.toml"
+hash = "f4043906ffe41d93ed6a558d80242f1c277674b9d0435592f73084daf6841f7a"
+metafile = true
+
+[[files]]
 file = "mods/personality-1-21-1-5-0-2.pw.toml"
 hash = "b4ea85dbf230444e2bd60e6bd08a69feba60643e4b86df39e139f14d8a4a7742"
 metafile = true
@@ -1653,6 +1683,11 @@ metafile = true
 [[files]]
 file = "mods/sootychimneys-neoforge-1-3-5.pw.toml"
 hash = "7d7999ea0180ececbf8b3d86fa57f47bc7b31489f461d1e9eb78d16388fd2d46"
+metafile = true
+
+[[files]]
+file = "mods/sound-physics-remastered.pw.toml"
+hash = "80335521d4200bbbb0506da57e75e77811f55d39c6e23a0f53e7f6ca03e814e7"
 metafile = true
 
 [[files]]
