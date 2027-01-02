@@ -6,11 +6,11 @@ pack-format = "packwiz:1.1.0"
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "3950d40268c7c9af06ae5d62a7db13caff5caeda665aab3b6ed1665b304d3713"
+hash = "14a86366392c37bcbc8ce43d318da53b2ff1ef5347ca82faafeadc40aedab890"
 
 [versions]
 minecraft = "1.21.1"
-neoforge = "21.1.269"
+neoforge = "21.1.270"
 
 [options]
 datapack-folder = "moonlight-global-datapacks"

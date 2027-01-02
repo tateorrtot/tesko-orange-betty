@@ -1,0 +1,608 @@
+{
+  "general": {},
+  "structure_namespaces": [],
+  "structures": [],
+  "structure_sets": [
+    {
+      "name": "ars_additions:arcane_library",
+      "frequency": 0.25
+    },
+    {
+      "name": "ars_additions:nexus_tower",
+      "frequency": 0.25
+    },
+    {
+      "name": "ars_additions:ruined_portal",
+      "frequency": 0.25
+    },
+    {
+      "name": "ars_elemental:starbuncle_shrine",
+      "frequency": 0.25
+    },
+    {
+      "name": "ars_nouveau:wilden_den_set",
+      "frequency": 0.25
+    },
+    {
+      "name": "ars_structurize:archwoodvillage",
+      "frequency": 0.25
+    },
+    {
+      "name": "ars_structurize:bookwrym_library",
+      "frequency": 0.25
+    },
+    {
+      "name": "ars_structurize:drygmy_pens",
+      "frequency": 0.25
+    },
+    {
+      "name": "ars_structurize:giantarchwoodtreevexing",
+      "frequency": 0.25
+    },
+    {
+      "name": "ars_structurize:golem_geode",
+      "frequency": 0.25
+    },
+    {
+      "name": "ars_structurize:source_berry_farm",
+      "frequency": 0.25
+    },
+    {
+      "name": "ars_structurize:whirlsprig_clearing",
+      "frequency": 0.25
+    },
+    {
+      "name": "ars_structurize:wixie_hut",
+      "frequency": 0.25
+    },
+    {
+      "name": "caverns_and_chasms:forges",
+      "frequency": 0.5
+    },
+    {
+      "name": "caverns_and_chasms:tin_monoliths",
+      "frequency": 0.5
+    },
+    {
+      "name": "caverns_and_chasms:vaults",
+      "frequency": 0.5
+    },
+    {
+      "name": "create_ltab:birch_structures",
+      "frequency": 0.25
+    },
+    {
+      "name": "create_ltab:cave_ruins",
+      "frequency": 0.25
+    },
+    {
+      "name": "create_ltab:cherry_house",
+      "frequency": 0.25
+    },
+    {
+      "name": "create_ltab:dark_forest_house",
+      "frequency": 0.25
+    },
+    {
+      "name": "create_ltab:desert_structures",
+      "frequency": 0.25
+    },
+    {
+      "name": "create_ltab:grot",
+      "frequency": 0.25
+    },
+    {
+      "name": "create_ltab:jungle_structures",
+      "frequency": 0.25
+    },
+    {
+      "name": "create_ltab:mangrove_structures",
+      "frequency": 0.25
+    },
+    {
+      "name": "create_ltab:nether_roof_house",
+      "frequency": 0.25
+    },
+    {
+      "name": "create_ltab:not__junos_house",
+      "frequency": 0.25
+    },
+    {
+      "name": "create_ltab:pillage",
+      "frequency": 0.25
+    },
+    {
+      "name": "create_ltab:plains_structures",
+      "frequency": 0.25
+    },
+    {
+      "name": "create_ltab:quarry",
+      "frequency": 0.175
+    },
+    {
+      "name": "create_ltab:ruins",
+      "frequency": 0.25
+    },
+    {
+      "name": "create_ltab:snow_structures",
+      "frequency": 0.25
+    },
+    {
+      "name": "create_ltab:spruce_structures",
+      "frequency": 0.25
+    },
+    {
+      "name": "create_ltab:the_bunker",
+      "frequency": 0.25
+    },
+    {
+      "name": "create_ltab:thecastle",
+      "frequency": 0.125
+    },
+    {
+      "name": "create_ltab:water_pre",
+      "frequency": 0.25
+    },
+    {
+      "name": "create_rustic_structures:rustic_barn",
+      "frequency": 0.25
+    },
+    {
+      "name": "create_rustic_structures:rustic_smithy",
+      "frequency": 0.25
+    },
+    {
+      "name": "create_rustic_structures:rustic_well",
+      "frequency": 0.25
+    },
+    {
+      "name": "create_rustic_structures:rustic_windmill",
+      "frequency": 0.25
+    },
+    {
+      "name": "explorify:badlands_pyramids",
+      "frequency": 0.375
+    },
+    {
+      "name": "explorify:black_spirals",
+      "frequency": 0.5
+    },
+    {
+      "name": "explorify:campsites",
+      "frequency": 0.4
+    },
+    {
+      "name": "explorify:dark_forest_settlements",
+      "frequency": 0.4
+    },
+    {
+      "name": "explorify:desert_shrines",
+      "frequency": 0.5
+    },
+    {
+      "name": "explorify:end_shipwrecks",
+      "frequency": 0.25
+    },
+    {
+      "name": "explorify:farmsteads",
+      "frequency": 0.4
+    },
+    {
+      "name": "explorify:guide_posts",
+      "frequency": 0.375
+    },
+    {
+      "name": "explorify:mangrove_huts",
+      "frequency": 0.5
+    },
+    {
+      "name": "explorify:mausoleums",
+      "frequency": 0.4
+    },
+    {
+      "name": "explorify:ruins",
+      "frequency": 0.4
+    },
+    {
+      "name": "explorify:supply_caches",
+      "frequency": 0.375
+    },
+    {
+      "name": "explorify:taverns",
+      "frequency": 0.4
+    },
+    {
+      "name": "explorify:watchtowers",
+      "frequency": 0.375
+    },
+    {
+      "name": "farmers_structures:aethers_with_all",
+      "frequency": 0.5
+    },
+    {
+      "name": "farmers_structures:afterdark_farms_with_all",
+      "frequency": 0.5
+    },
+    {
+      "name": "farmers_structures:aquacultures_beach_with_all",
+      "frequency": 0.5
+    },
+    {
+      "name": "farmers_structures:aquacultures_cod_with_all",
+      "frequency": 0.5
+    },
+    {
+      "name": "farmers_structures:aquacultures_common_with_all",
+      "frequency": 0.5
+    },
+    {
+      "name": "farmers_structures:cacaos_with_all",
+      "frequency": 0.5
+    },
+    {
+      "name": "farmers_structures:cooks_moss_with_all",
+      "frequency": 0.5
+    },
+    {
+      "name": "farmers_structures:cooks_nether_1_with_all",
+      "frequency": 0.5
+    },
+    {
+      "name": "farmers_structures:cooks_nether_2_with_all",
+      "frequency": 0.5
+    },
+    {
+      "name": "farmers_structures:cooks_with_all",
+      "frequency": 0.5
+    },
+    {
+      "name": "farmers_structures:deeper_farms_with_all",
+      "frequency": 0.5
+    },
+    {
+      "name": "farmers_structures:fishs_stew_with_all",
+      "frequency": 0.5
+    },
+    {
+      "name": "farmers_structures:flesh_farms_with_all",
+      "frequency": 0.5
+    },
+    {
+      "name": "farmers_structures:honey_cake_farms_with_all",
+      "frequency": 0.5
+    },
+    {
+      "name": "farmers_structures:ratatouilles_with_all",
+      "frequency": 0.5
+    },
+    {
+      "name": "farmers_structures:shepherd_farms_with_all",
+      "frequency": 0.5
+    },
+    {
+      "name": "farmers_structures:squids_with_all",
+      "frequency": 0.5
+    },
+    {
+      "name": "farmers_structures:sushus_with_all",
+      "frequency": 0.5
+    },
+    {
+      "name": "farmers_structures:undergardens_sea_with_all",
+      "frequency": 0.5
+    },
+    {
+      "name": "farmers_structures:undergardens_with_all",
+      "frequency": 0.5
+    },
+    {
+      "name": "hauntedharvest:abandoned_farm",
+      "frequency": 0.5
+    },
+    {
+      "name": "hexalia:herbalist_hut",
+      "frequency": 0.5
+    },
+    {
+      "name": "illagerinvasion:firecaller_hut",
+      "frequency": 0.5
+    },
+    {
+      "name": "illagerinvasion:illager_fort",
+      "frequency": 0.1
+    },
+    {
+      "name": "illagerinvasion:illusioner_tower",
+      "frequency": 0.5
+    },
+    {
+      "name": "illagerinvasion:labyrinth",
+      "frequency": 0.5
+    },
+    {
+      "name": "illagerinvasion:sorcerer_hut",
+      "frequency": 0.5
+    },
+    {
+      "name": "nova_structures:badlands_miner_outpost",
+      "frequency": 0.5
+    },
+    {
+      "name": "nova_structures:badlands_miner_outpost_mineshafts",
+      "frequency": 0.5
+    },
+    {
+      "name": "nova_structures:bunker",
+      "frequency": 0.5
+    },
+    {
+      "name": "nova_structures:conduit_ruin",
+      "frequency": 0.5
+    },
+    {
+      "name": "nova_structures:creeping_crypt",
+      "frequency": 0.5
+    },
+    {
+      "name": "nova_structures:deepslate_camp",
+      "frequency": 0.5
+    },
+    {
+      "name": "nova_structures:desert_ruins",
+      "frequency": 0.5
+    },
+    {
+      "name": "nova_structures:end_castle",
+      "frequency": 0.5
+    },
+    {
+      "name": "nova_structures:end_lighthouses",
+      "frequency": 0.5
+    },
+    {
+      "name": "nova_structures:end_ship",
+      "frequency": 0.125
+    },
+    {
+      "name": "nova_structures:firewatch_towers",
+      "frequency": 0.5
+    },
+    {
+      "name": "nova_structures:illager_camp",
+      "frequency": 0.5
+    },
+    {
+      "name": "nova_structures:illager_hideout",
+      "frequency": 0.5
+    },
+    {
+      "name": "nova_structures:jungle_ruins",
+      "frequency": 0.5
+    },
+    {
+      "name": "nova_structures:mangrove_witch_hut",
+      "frequency": 0.5
+    },
+    {
+      "name": "nova_structures:nether_camps",
+      "frequency": 0.5
+    },
+    {
+      "name": "nova_structures:nether_skeleton_towers",
+      "frequency": 0.5
+    },
+    {
+      "name": "nova_structures:nether_structures",
+      "frequency": 0.5
+    },
+    {
+      "name": "nova_structures:remnants",
+      "frequency": 0.5
+    },
+    {
+      "name": "nova_structures:ruin_town",
+      "frequency": 0.5
+    },
+    {
+      "name": "nova_structures:shrine_tower",
+      "frequency": 0.5
+    },
+    {
+      "name": "nova_structures:shrines",
+      "frequency": 0.5
+    },
+    {
+      "name": "nova_structures:stray_fort",
+      "frequency": 0.5
+    },
+    {
+      "name": "nova_structures:swamp_structure",
+      "frequency": 0.5
+    },
+    {
+      "name": "nova_structures:taverns",
+      "frequency": 0.5
+    },
+    {
+      "name": "nova_structures:trident_trial_monument",
+      "frequency": 0.5
+    },
+    {
+      "name": "nova_structures:undead_crypt",
+      "frequency": 0.5
+    },
+    {
+      "name": "nova_structures:underground_house",
+      "frequency": 0.5
+    },
+    {
+      "name": "nova_structures:villages_birch",
+      "frequency": 0.5
+    },
+    {
+      "name": "nova_structures:villages_jungle",
+      "frequency": 0.5
+    },
+    {
+      "name": "nova_structures:villages_swamp",
+      "frequency": 0.5
+    },
+    {
+      "name": "nova_structures:wells",
+      "frequency": 0.5
+    },
+    {
+      "name": "nova_structures:wild_ruin",
+      "frequency": 0.5
+    },
+    {
+      "name": "repurposed_structures:ancient_cities_end",
+      "frequency": 0.5
+    },
+    {
+      "name": "repurposed_structures:ancient_cities_nether",
+      "frequency": 0.5
+    },
+    {
+      "name": "repurposed_structures:ancient_cities_overworld",
+      "frequency": 0.5
+    },
+    {
+      "name": "repurposed_structures:bastions_overworld",
+      "frequency": 0.5
+    },
+    {
+      "name": "repurposed_structures:cities_nether",
+      "frequency": 0.5
+    },
+    {
+      "name": "repurposed_structures:cities_overworld",
+      "frequency": 0.5
+    },
+    {
+      "name": "repurposed_structures:fortresses_overworld",
+      "frequency": 0.5
+    },
+    {
+      "name": "repurposed_structures:igloos_overworld",
+      "frequency": 0.5
+    },
+    {
+      "name": "repurposed_structures:mansions_mangrove",
+      "frequency": 0.5
+    },
+    {
+      "name": "repurposed_structures:mansions_overworld",
+      "frequency": 0.5
+    },
+    {
+      "name": "repurposed_structures:mineshafts_end",
+      "frequency": 0.003
+    },
+    {
+      "name": "repurposed_structures:mineshafts_nether",
+      "frequency": 0.0014
+    },
+    {
+      "name": "repurposed_structures:mineshafts_ocean",
+      "frequency": 0.0004
+    },
+    {
+      "name": "repurposed_structures:mineshafts_overworld",
+      "frequency": 0.0006
+    },
+    {
+      "name": "repurposed_structures:monuments_nether",
+      "frequency": 0.5
+    },
+    {
+      "name": "repurposed_structures:monuments_overworld",
+      "frequency": 0.5
+    },
+    {
+      "name": "repurposed_structures:outposts_end",
+      "frequency": 0.5
+    },
+    {
+      "name": "repurposed_structures:outposts_nether",
+      "frequency": 0.5
+    },
+    {
+      "name": "repurposed_structures:outposts_ocean",
+      "frequency": 0.5
+    },
+    {
+      "name": "repurposed_structures:outposts_overworld",
+      "frequency": 0.5
+    },
+    {
+      "name": "repurposed_structures:pyramids_end",
+      "frequency": 0.5
+    },
+    {
+      "name": "repurposed_structures:pyramids_mushroom",
+      "frequency": 0.5
+    },
+    {
+      "name": "repurposed_structures:pyramids_nether",
+      "frequency": 0.5
+    },
+    {
+      "name": "repurposed_structures:pyramids_overworld",
+      "frequency": 0.5
+    },
+    {
+      "name": "repurposed_structures:ruined_portals_end",
+      "frequency": 0.5
+    },
+    {
+      "name": "repurposed_structures:ruins_nether",
+      "frequency": 0.5
+    },
+    {
+      "name": "repurposed_structures:ruins_overworld",
+      "frequency": 0.5
+    },
+    {
+      "name": "repurposed_structures:shipwrecks_end",
+      "frequency": 0.5
+    },
+    {
+      "name": "repurposed_structures:shipwrecks_nether",
+      "frequency": 0.5
+    },
+    {
+      "name": "repurposed_structures:strongholds_end",
+      "frequency": 0.5
+    },
+    {
+      "name": "repurposed_structures:strongholds_nether",
+      "frequency": 0.5
+    },
+    {
+      "name": "repurposed_structures:temples_nether",
+      "frequency": 0.5
+    },
+    {
+      "name": "repurposed_structures:temples_overworld",
+      "frequency": 0.5
+    },
+    {
+      "name": "repurposed_structures:villages_mushroom",
+      "frequency": 0.5
+    },
+    {
+      "name": "repurposed_structures:villages_nether",
+      "frequency": 0.5
+    },
+    {
+      "name": "repurposed_structures:villages_overworld",
+      "frequency": 0.5
+    },
+    {
+      "name": "repurposed_structures:witch_huts_overworld",
+      "frequency": 0.5
+    }
+  ],
+  "structure_template_pools": []
+}

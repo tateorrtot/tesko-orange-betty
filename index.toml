@@ -798,6 +798,10 @@ hash = "5bf500b85fbcdded50f7f48b953fd052fd60d3bd4716ed046b2cb529ee050e37"
 preserve = true
 
 [[files]]
+file = "config/structurify.json"
+hash = "6403179870cb8b244ebf81e078f11597b0a6ea776cbb5aef4a9219c016dd96cf"
+
+[[files]]
 file = "config/supplementaries-client.toml"
 hash = "6cdc1e654ec009f8aee1d01d85792d3455981faac8df0d84c9dad4f8bc3d5a82"
 
@@ -1810,6 +1814,11 @@ metafile = true
 [[files]]
 file = "mods/stone-zone.pw.toml"
 hash = "33a96471dc112e444ca36799108db230419293dfe5096e113d4a9afab3052cdd"
+metafile = true
+
+[[files]]
+file = "mods/structurify.pw.toml"
+hash = "525721054a6788dfeb36276dee55100414b265a60b9bce655612930ad3705d15"
 metafile = true
 
 [[files]]
