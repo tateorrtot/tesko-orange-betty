@@ -363,6 +363,10 @@ file = "config/curios-server.toml"
 hash = "1a3bee95a96f082b8e97cccbce30c1efe1352b616c78e06d5884fd4475668add"
 
 [[files]]
+file = "config/dmr-server.toml"
+hash = "9ceb26f20ca5882b7ad1cded8f6720044cb98e655e81b44c349f9629c5f65717"
+
+[[files]]
 file = "config/easyanvils-client.toml"
 hash = "e7f75aee2a53eee492917c12e6ee3f7f69808877e59e6b2e8024408e961d8754"
 
